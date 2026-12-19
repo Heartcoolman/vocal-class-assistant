@@ -1,0 +1,20 @@
+OpenAI Whisper multilingual "base" model (converted to ONNX int8)
+
+Repository: https://github.com/openai/whisper
+Source URL: https://openaipublic.blob.core.windows.net/main/whisper/models/ed3a0b6b1c0edf879ad9b11b1af5a0e6ab5db9205f891f668f8b0e6c6326e34e/base.pt
+            (equivalent to whisper._MODELS['base'] on openaipublic.azureedge.net)
+File size:  145262807 bytes
+SHA-256:    ed3a0b6b1c0edf879ad9b11b1af5a0e6ab5db9205f891f668f8b0e6c6326e34e
+Licence:    MIT License (see LICENSE, Copyright (c) 2022 OpenAI)
+
+Conversion (performed locally with torch.load(..., weights_only=True)):
+1. Exported with PyTorch 2.11.0 legacy TorchScript ONNX exporter (opset 17, ir_version <= 9):
+   - encoder.onnx: log-mel [1, 80, 3000] -> pre-projected decoder cross-attention K/V tensors (6 layers).
+   - decoder.onnx: token IDs + explicit self-attention KV cache + cross-attention K/V -> final-position logits + updated self-attention KV cache.
+   - Maximum logit difference vs whisper.model.Whisper.decoder: 1.07e-4.
+2. Dynamic quantization via onnxruntime 1.25.1 (quantize_dynamic, QuantType.QUInt8):
+   - encoder.int8.onnx (29031643 bytes, sha256 bda40e090e4433c203ed7dd2e85182352e8e2122eb03b2f183296d9d53e088b1): MatMul quantized.
+   - decoder.int8.onnx (49823864 bytes, sha256 01d7de32abaa85ac7cae105c1c6dd09f4ac4c9b8e70822bedd48ca90d408de09): MatMul and Gather quantized; tied token_embedding weight shared between the Gather lookup (axis=1 + Transpose) and the output MatMulInteger to avoid storing the 51865x512 table twice.
+3. meta.json and vocab.bin extracted from the installed openai-whisper 20250625 package (mel_filters.npz mel_80 sparse non-zeros and multilingual.tiktoken raw token bytes for IDs 0..50256).
+
+Inference code in app/renderer/js/asr-core.js mirrors Whisper's log-mel spectrogram and timestamp logit rules (MIT).

@@ -1,0 +1,164 @@
+{
+  "electron": "22.3.27",
+  "chrome": "108.0.5359.215",
+  "arch": "arm64",
+  "test": "mem300-48k",
+  "results": {
+    "mem300_48k": {
+      "seconds": 300,
+      "sampleRate": 48000,
+      "ms": 29465,
+      "rtf": 0.0982,
+      "footprintBeforeMB": 133,
+      "footprintPeakBeforeMB": 172,
+      "footprintAfterMB": 403,
+      "footprintPeakMB": 738,
+      "rendererRssBeforeMB": 217,
+      "rendererRssPeakMB": 977,
+      "rendererRssPeakDeltaMB": 761,
+      "inputAndOutputArraysMB": 330,
+      "jsHeapBeforeMB": 117,
+      "jsHeapPeakMB": 117,
+      "rafFrames": 3233,
+      "rafMaxGapMs": 16.7,
+      "rafFramesOver50ms": 0,
+      "maxProgressGapMs": 619,
+      "progressMonotonic": true,
+      "stages": [
+        "正在载入模型",
+        "正在分离人声",
+        "正在合成音轨"
+      ],
+      "lengthOk": true,
+      "maxSumErr": 2.9802322387695312e-8,
+      "memSeriesMsMB": [
+        [
+          0,
+          217
+        ],
+        [
+          971,
+          684
+        ],
+        [
+          1959,
+          718
+        ],
+        [
+          2904,
+          756
+        ],
+        [
+          3879,
+          767
+        ],
+        [
+          4857,
+          785
+        ],
+        [
+          5834,
+          799
+        ],
+        [
+          6804,
+          821
+        ],
+        [
+          7780,
+          834
+        ],
+        [
+          8745,
+          852
+        ],
+        [
+          9698,
+          812
+        ],
+        [
+          10645,
+          839
+        ],
+        [
+          11583,
+          858
+        ],
+        [
+          12533,
+          810
+        ],
+        [
+          13475,
+          828
+        ],
+        [
+          14436,
+          843
+        ],
+        [
+          15367,
+          861
+        ],
+        [
+          16309,
+          879
+        ],
+        [
+          17274,
+          835
+        ],
+        [
+          18221,
+          856
+        ],
+        [
+          19167,
+          871
+        ],
+        [
+          20104,
+          899
+        ],
+        [
+          21060,
+          917
+        ],
+        [
+          22004,
+          931
+        ],
+        [
+          22945,
+          950
+        ],
+        [
+          23888,
+          964
+        ],
+        [
+          24829,
+          919
+        ],
+        [
+          25775,
+          945
+        ],
+        [
+          26721,
+          959
+        ],
+        [
+          27670,
+          977
+        ],
+        [
+          28614,
+          929
+        ]
+      ]
+    }
+  },
+  "mem300-48kSec": 32.5,
+  "nonLocalRequests": []
+}

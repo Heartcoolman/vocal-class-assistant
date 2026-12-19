@@ -1,0 +1,5596 @@
+{
+  "22": {
+    "shapes": {
+      "stereo-0.5s-44k": {
+        "outChannels": [
+          2,
+          2
+        ],
+        "lengthOk": true,
+        "sampleRate": 44100,
+        "maxSumErr": 1.4901161193847656e-8,
+        "finite": true
+      },
+      "mono-3s-22k": {
+        "outChannels": [
+          2,
+          2
+        ],
+        "lengthOk": true,
+        "sampleRate": 22050,
+        "maxSumErr": 1.4901161193847656e-8,
+        "finite": true
+      },
+      "stereo-3s-48k": {
+        "outChannels": [
+          2,
+          2
+        ],
+        "lengthOk": true,
+        "sampleRate": 48000,
+        "maxSumErr": 1.4901161193847656e-8,
+        "finite": true
+      },
+      "mono-1sample-44k": {
+        "outChannels": [
+          2,
+          2
+        ],
+        "lengthOk": true,
+        "sampleRate": 44100,
+        "maxSumErr": 5.275069270282984e-11,
+        "finite": true
+      }
+    },
+    "boundary": {
+      "shiftSamples": 7497,
+      "segmentOverlapCentersSec": [
+        10.3,
+        19.2,
+        28.2,
+        37.1
+      ],
+      "diffDbNearBoundaries": {
+        "median": -19.156,
+        "max": 1.939,
+        "windows": 120
+      },
+      "diffDbElsewhere": {
+        "median": -20.297,
+        "max": 1.178,
+        "windows": 288
+      },
+      "vocalsMaxSecondDifference": 0.40430032555013895,
+      "vocalsMaxSecondDifferenceAtSec": 13.6,
+      "thatPointDistanceToNearestOverlapCenterSec": 3.3
+    },
+    "diff": {
+      "demoNote": "reference for the demo variants = vocals from the same-render pair (lag 0, least-squares gain)",
+      "demo-same-render": {
+        "lagSamples": 0,
+        "gains": [
+          0.8557,
+          0.8595
+        ],
+        "quality": 0.99966,
+        "usable": true,
+        "ms": 264,
+        "lengthOk": true
+      },
+      "demo-acc-delay1234-x0.8-mp3-192k": {
+        "lagSamples": 1234,
+        "gains": [
+          1.1001,
+          1.1042
+        ],
+        "quality": 0.99964,
+        "usable": true,
+        "ms": 257,
+        "lengthOk": true,
+        "vocalSdr": 11.481
+      },
+      "demo-acc-delay1234-x0.8-wav": {
+        "lagSamples": 1234,
+        "gains": [
+          1.0696,
+          1.0744
+        ],
+        "quality": 0.99966,
+        "usable": true,
+        "ms": 252,
+        "lengthOk": true,
+        "vocalSdr": 72.153
+      },
+      "demo-acc-early1234-wav": {
+        "lagSamples": -1234,
+        "gains": [
+          0.8557,
+          0.8596
+        ],
+        "quality": 0.99966,
+        "usable": true,
+        "ms": 244,
+        "lengthOk": true,
+        "vocalSdr": 17.568
+      },
+      "mismatch-demo-vs-other-song": {
+        "lagSamples": -88176,
+        "gains": [
+          0.1494,
+          0.1622
+        ],
+        "quality": 0,
+        "usable": false,
+        "ms": 250,
+        "lengthOk": true
+      },
+      "musdb-real-vocal-acc-delay777-x1.3-mp3-128k": {
+        "lagSamples": 777,
+        "gains": [
+          0.7992,
+          0.8026
+        ],
+        "quality": 0.99919,
+        "usable": true,
+        "ms": 219,
+        "lengthOk": true,
+        "vocalSdr": 17.362
+      },
+      "mismatch-musdb-wrong-acc": {
+        "lagSamples": 87008,
+        "gains": [
+          -0.0138,
+          -0.0209
+        ],
+        "quality": 0,
+        "usable": false,
+        "ms": 214,
+        "lengthOk": true,
+        "vocalSdr": -1.618
+      },
+      "musdb-acc-speed-drift-200ppm": {
+        "lagSamples": -120,
+        "gains": [
+          0.2018,
+          0.1697
+        ],
+        "quality": 0,
+        "usable": false,
+        "ms": 227,
+        "lengthOk": true,
+        "vocalSdr": -1.46
+      },
+      "musdb-real-vocal-model-separate-for-comparison": {
+        "vocalSdr": 7.528
+      }
+    },
+    "diffscan": {
+      "pairs": 48,
+      "matched": {
+        "minQuality": 0.990432025097182,
+        "medianQuality": 0.9994738292662183,
+        "lagsCorrect": 48,
+        "usable": 48,
+        "medianVocalSdr": 16.627,
+        "minVocalSdr": 9.88
+      },
+      "matchedVocalsPlus9_5dB": {
+        "minQuality": 0.9459568627787655,
+        "usable": 48
+      },
+      "mismatched": {
+        "maxQuality": 0,
+        "usable": 0
+      },
+      "rows": [
+        {
+          "tag": "00",
+          "inputSnrDb": -3.737,
+          "quality": 0.999111860281571,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 12.986,
+          "loudVocalsQuality": 0.9988094942744592,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "01",
+          "inputSnrDb": -1.116,
+          "quality": 0.9988882887776508,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 15,
+          "loudVocalsQuality": 0.9985492206222581,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "02",
+          "inputSnrDb": -2.148,
+          "quality": 0.9984405573786287,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 15.707,
+          "loudVocalsQuality": 0.9970468531975166,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "03",
+          "inputSnrDb": -8.42,
+          "quality": 0.9997508723432139,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 17.037,
+          "loudVocalsQuality": 0.9990187043061979,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "04",
+          "inputSnrDb": -6.044,
+          "quality": 0.9994995143396206,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 14.949,
+          "loudVocalsQuality": 0.9993200823916797,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "05",
+          "inputSnrDb": -3.392,
+          "quality": 0.999497619049963,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 14.432,
+          "loudVocalsQuality": 0.999422088930858,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "06",
+          "inputSnrDb": -6.796,
+          "quality": 0.9985927108863686,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 14.955,
+          "loudVocalsQuality": 0.9954698299943104,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "07",
+          "inputSnrDb": -5.579,
+          "quality": 0.9998631099059205,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 19.828,
+          "loudVocalsQuality": 0.9997698911002113,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "08",
+          "inputSnrDb": -8.371,
+          "quality": 0.9989628179722979,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 10.533,
+          "loudVocalsQuality": 0.9988405647973793,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "09",
+          "inputSnrDb": 0.016,
+          "quality": 0.9978700001276549,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 19.339,
+          "loudVocalsQuality": 0.9948505701076831,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "10",
+          "inputSnrDb": -4.996,
+          "quality": 0.9999229377792893,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 26.973,
+          "loudVocalsQuality": 0.9997082138408868,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "11",
+          "inputSnrDb": -1.893,
+          "quality": 0.9994371006072932,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 15.718,
+          "loudVocalsQuality": 0.9992688026216163,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "12",
+          "inputSnrDb": -1.269,
+          "quality": 0.9993912906598228,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 19.289,
+          "loudVocalsQuality": 0.998910591001277,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "13",
+          "inputSnrDb": -3.25,
+          "quality": 0.9990724959612802,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 14.691,
+          "loudVocalsQuality": 0.9985505139547678,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "14",
+          "inputSnrDb": -3.388,
+          "quality": 0.9983284299180971,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 11.942,
+          "loudVocalsQuality": 0.9953239854208205,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "15",
+          "inputSnrDb": -4.537,
+          "quality": 0.990432025097182,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 12.978,
+          "loudVocalsQuality": 0.9459568627787655,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "16",
+          "inputSnrDb": -6.654,
+          "quality": 0.9997331721522222,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 16.627,
+          "loudVocalsQuality": 0.9990264965895912,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "17",
+          "inputSnrDb": -2.397,
+          "quality": 0.9991443762284813,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 17.085,
+          "loudVocalsQuality": 0.9990103388202419,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "18",
+          "inputSnrDb": -6.619,
+          "quality": 0.9996596128335183,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 16.647,
+          "loudVocalsQuality": 0.9995330130146665,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "19",
+          "inputSnrDb": -4.936,
+          "quality": 0.9989535108962178,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 14.954,
+          "loudVocalsQuality": 0.9950403446132674,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "20",
+          "inputSnrDb": -6.011,
+          "quality": 0.9988209347135282,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 13.385,
+          "loudVocalsQuality": 0.9983856412093757,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "21",
+          "inputSnrDb": -0.961,
+          "quality": 0.9997605491234667,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 22.688,
+          "loudVocalsQuality": 0.9996320639532795,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "22",
+          "inputSnrDb": -2.695,
+          "quality": 0.9993005714508152,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 15.514,
+          "loudVocalsQuality": 0.9987191993946984,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "23",
+          "inputSnrDb": -3.041,
+          "quality": 0.9996577325324516,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 19.453,
+          "loudVocalsQuality": 0.9995443815448622,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "24",
+          "inputSnrDb": -11.31,
+          "quality": 0.9996774248025596,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 12.785,
+          "loudVocalsQuality": 0.9995818442606401,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "25",
+          "inputSnrDb": -3.466,
+          "quality": 0.9995704000643586,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 20.859,
+          "loudVocalsQuality": 0.9993801571755917,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "26",
+          "inputSnrDb": -0.234,
+          "quality": 0.9994738292662183,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 23.452,
+          "loudVocalsQuality": 0.9992754770422364,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "29",
+          "inputSnrDb": -6.647,
+          "quality": 0.9995479236348014,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 17.682,
+          "loudVocalsQuality": 0.9988921305303998,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "30",
+          "inputSnrDb": -5.334,
+          "quality": 0.9996137198306322,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 17.081,
+          "loudVocalsQuality": 0.9994250982458215,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "31",
+          "inputSnrDb": -1.86,
+          "quality": 0.9997636054353561,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 26.827,
+          "loudVocalsQuality": 0.9996193806814689,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "32",
+          "inputSnrDb": -2.528,
+          "quality": 0.9995693060647721,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 20.015,
+          "loudVocalsQuality": 0.9981802722698921,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "33",
+          "inputSnrDb": -6.656,
+          "quality": 0.9996554501412318,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 11.581,
+          "loudVocalsQuality": 0.9995354214273156,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "34",
+          "inputSnrDb": -2.423,
+          "quality": 0.9995033438908898,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 17.562,
+          "loudVocalsQuality": 0.998938220914663,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "35",
+          "inputSnrDb": -3.361,
+          "quality": 0.9993066928283935,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 15.922,
+          "loudVocalsQuality": 0.9992685017263442,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "36",
+          "inputSnrDb": -5.29,
+          "quality": 0.9973810324440767,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 9.88,
+          "loudVocalsQuality": 0.9827959819707918,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "37",
+          "inputSnrDb": -9.662,
+          "quality": 0.9995730149315231,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 16.547,
+          "loudVocalsQuality": 0.9994213018868859,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "38",
+          "inputSnrDb": -5.018,
+          "quality": 0.9996406723802258,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 22.39,
+          "loudVocalsQuality": 0.9992973085633509,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "39",
+          "inputSnrDb": -4.649,
+          "quality": 0.9990957964038439,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 17.07,
+          "loudVocalsQuality": 0.9958882614636061,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "40",
+          "inputSnrDb": -3.027,
+          "quality": 0.9974486819615104,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 11.013,
+          "loudVocalsQuality": 0.9955029042344774,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "41",
+          "inputSnrDb": -4.457,
+          "quality": 0.9995645946530696,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 16.589,
+          "loudVocalsQuality": 0.999201938165234,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "42",
+          "inputSnrDb": -3.768,
+          "quality": 0.9998210728843501,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 22.389,
+          "loudVocalsQuality": 0.9996475482752109,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "43",
+          "inputSnrDb": -7.075,
+          "quality": 0.9996673882174777,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 15.562,
+          "loudVocalsQuality": 0.9994799175787908,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "44",
+          "inputSnrDb": -3.965,
+          "quality": 0.999785891428383,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 20.31,
+          "loudVocalsQuality": 0.9990791620240285,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "45",
+          "inputSnrDb": -8.857,
+          "quality": 0.9991617519842998,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 11.427,
+          "loudVocalsQuality": 0.9982351347258728,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "46",
+          "inputSnrDb": -8.906,
+          "quality": 0.9991716687734845,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 16.862,
+          "loudVocalsQuality": 0.9967706934466924,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "47",
+          "inputSnrDb": 0.429,
+          "quality": 0.9991561020616941,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 20.534,
+          "loudVocalsQuality": 0.9987678401066992,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "48",
+          "inputSnrDb": -7.505,
+          "quality": 0.9987758111360572,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 12.465,
+          "loudVocalsQuality": 0.9956895224448862,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "49",
+          "inputSnrDb": -2.251,
+          "quality": 0.9990669169004,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 18.744,
+          "loudVocalsQuality": 0.9987658885390628,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        }
+      ]
+    },
+    "musdb44k": {
+      "sampleRate": 44100,
+      "tracks": 50,
+      "tracksWithVocals": 48,
+      "median": {
+        "sdrVocals": 6.631,
+        "sdrAcc": 11.546,
+        "inputSnrDb": -3.965,
+        "vocalInAccDb": -10.594,
+        "vocalInAccFloorDb": -19.804,
+        "accInVocalsDb": -23.511
+      },
+      "mean": {
+        "sdrVocals": 6.845,
+        "sdrAcc": 11.345999999999998
+      },
+      "allLengthsOk": true,
+      "maxSumErr": 2.9802322387695312e-8,
+      "rows": [
+        {
+          "tag": "00",
+          "vocalDb": -21.286,
+          "inputSnrDb": -3.737,
+          "sdrVocals": 9.909,
+          "sdrAcc": 13.647,
+          "vocalInAccDb": -16.184,
+          "vocalInAccFloorDb": -25.483,
+          "accInVocalsDb": -28.516,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 927
+        },
+        {
+          "tag": "01",
+          "vocalDb": -22.416,
+          "inputSnrDb": -1.116,
+          "sdrVocals": 6.595,
+          "sdrAcc": 7.711,
+          "vocalInAccDb": -10.594,
+          "vocalInAccFloorDb": -21.311,
+          "accInVocalsDb": -17.366,
+          "lengthOk": true,
+          "sumErr": 1.4901161193847656e-8,
+          "ms": 896
+        },
+        {
+          "tag": "02",
+          "vocalDb": -20.461,
+          "inputSnrDb": -2.148,
+          "sdrVocals": 9.919,
+          "sdrAcc": 12.067,
+          "vocalInAccDb": -15.169,
+          "vocalInAccFloorDb": -20.334,
+          "accInVocalsDb": -22.706,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 928
+        },
+        {
+          "tag": "03",
+          "vocalDb": -24.954,
+          "inputSnrDb": -8.42,
+          "sdrVocals": 4.762,
+          "sdrAcc": 13.182,
+          "vocalInAccDb": -6.683,
+          "vocalInAccFloorDb": -8.722,
+          "accInVocalsDb": -21.667,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 907
+        },
+        {
+          "tag": "04",
+          "vocalDb": -23.424,
+          "inputSnrDb": -6.044,
+          "sdrVocals": 3.48,
+          "sdrAcc": 9.524,
+          "vocalInAccDb": -4.665,
+          "vocalInAccFloorDb": -15.142,
+          "accInVocalsDb": -25.139,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 915
+        },
+        {
+          "tag": "05",
+          "vocalDb": -23.201,
+          "inputSnrDb": -3.392,
+          "sdrVocals": 9.497,
+          "sdrAcc": 12.888,
+          "vocalInAccDb": -13.992,
+          "vocalInAccFloorDb": -21.373,
+          "accInVocalsDb": -24.141,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 895
+        },
+        {
+          "tag": "06",
+          "vocalDb": -25.846,
+          "inputSnrDb": -6.796,
+          "sdrVocals": 3.934,
+          "sdrAcc": 10.73,
+          "vocalInAccDb": -5.098,
+          "vocalInAccFloorDb": -12.48,
+          "accInVocalsDb": -28.481,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 908
+        },
+        {
+          "tag": "07",
+          "vocalDb": -23.837,
+          "inputSnrDb": -5.579,
+          "sdrVocals": 6.165,
+          "sdrAcc": 11.744,
+          "vocalInAccDb": -9.181,
+          "vocalInAccFloorDb": -16.233,
+          "accInVocalsDb": -25.403,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 900
+        },
+        {
+          "tag": "08",
+          "vocalDb": -24.667,
+          "inputSnrDb": -8.371,
+          "sdrVocals": 2.133,
+          "sdrAcc": 10.505,
+          "vocalInAccDb": -4.149,
+          "vocalInAccFloorDb": -19.846,
+          "accInVocalsDb": -24.714,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 915
+        },
+        {
+          "tag": "09",
+          "vocalDb": -19.286,
+          "inputSnrDb": 0.016,
+          "sdrVocals": 6.078,
+          "sdrAcc": 6.062,
+          "vocalInAccDb": -9.594,
+          "vocalInAccFloorDb": -19.804,
+          "accInVocalsDb": -14.751,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 909
+        },
+        {
+          "tag": "10",
+          "vocalDb": -25.889,
+          "inputSnrDb": -4.996,
+          "sdrVocals": 13.474,
+          "sdrAcc": 18.47,
+          "vocalInAccDb": -21.743,
+          "vocalInAccFloorDb": -20.689,
+          "accInVocalsDb": -24.453,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 916
+        },
+        {
+          "tag": "11",
+          "vocalDb": -21.603,
+          "inputSnrDb": -1.893,
+          "sdrVocals": 6.631,
+          "sdrAcc": 8.523,
+          "vocalInAccDb": -11.193,
+          "vocalInAccFloorDb": -22.443,
+          "accInVocalsDb": -16.454,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 909
+        },
+        {
+          "tag": "12",
+          "vocalDb": -19.395,
+          "inputSnrDb": -1.269,
+          "sdrVocals": 9.063,
+          "sdrAcc": 10.332,
+          "vocalInAccDb": -14.525,
+          "vocalInAccFloorDb": -17.527,
+          "accInVocalsDb": -15.93,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 905
+        },
+        {
+          "tag": "13",
+          "vocalDb": -21.401,
+          "inputSnrDb": -3.25,
+          "sdrVocals": 8.286,
+          "sdrAcc": 11.536,
+          "vocalInAccDb": -14.348,
+          "vocalInAccFloorDb": -21.781,
+          "accInVocalsDb": -23.606,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 897
+        },
+        {
+          "tag": "14",
+          "vocalDb": -22.748,
+          "inputSnrDb": -3.388,
+          "sdrVocals": 5.1,
+          "sdrAcc": 8.488,
+          "vocalInAccDb": -8.931,
+          "vocalInAccFloorDb": -14.542,
+          "accInVocalsDb": -17.225,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 906
+        },
+        {
+          "tag": "15",
+          "vocalDb": -22.618,
+          "inputSnrDb": -4.537,
+          "sdrVocals": 4.914,
+          "sdrAcc": 9.451,
+          "vocalInAccDb": -9.906,
+          "vocalInAccFloorDb": -19.31,
+          "accInVocalsDb": -18.874,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 902
+        },
+        {
+          "tag": "16",
+          "vocalDb": -24.603,
+          "inputSnrDb": -6.654,
+          "sdrVocals": 6.205,
+          "sdrAcc": 12.859,
+          "vocalInAccDb": -11.616,
+          "vocalInAccFloorDb": -21.717,
+          "accInVocalsDb": -24.748,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 898
+        },
+        {
+          "tag": "17",
+          "vocalDb": -19.984,
+          "inputSnrDb": -2.397,
+          "sdrVocals": 5.888,
+          "sdrAcc": 8.286,
+          "vocalInAccDb": -8.82,
+          "vocalInAccFloorDb": -21.519,
+          "accInVocalsDb": -21.463,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 919
+        },
+        {
+          "tag": "18",
+          "vocalDb": -24.36,
+          "inputSnrDb": -6.619,
+          "sdrVocals": 9.146,
+          "sdrAcc": 15.765,
+          "vocalInAccDb": -14.523,
+          "vocalInAccFloorDb": -21.285,
+          "accInVocalsDb": -28.158,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 898
+        },
+        {
+          "tag": "19",
+          "vocalDb": -29.919,
+          "inputSnrDb": -4.936,
+          "sdrVocals": 5.595,
+          "sdrAcc": 10.531,
+          "vocalInAccDb": -7.091,
+          "vocalInAccFloorDb": -16.969,
+          "accInVocalsDb": -28.086,
+          "lengthOk": true,
+          "sumErr": 1.4901161193847656e-8,
+          "ms": 923
+        },
+        {
+          "tag": "20",
+          "vocalDb": -24.39,
+          "inputSnrDb": -6.011,
+          "sdrVocals": 5.726,
+          "sdrAcc": 11.737,
+          "vocalInAccDb": -9.249,
+          "vocalInAccFloorDb": -16.682,
+          "accInVocalsDb": -21.062,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 900
+        },
+        {
+          "tag": "21",
+          "vocalDb": -22.07,
+          "inputSnrDb": -0.961,
+          "sdrVocals": 11.379,
+          "sdrAcc": 12.34,
+          "vocalInAccDb": -15.776,
+          "vocalInAccFloorDb": -23.667,
+          "accInVocalsDb": -27.431,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 907
+        },
+        {
+          "tag": "22",
+          "vocalDb": -22.504,
+          "inputSnrDb": -2.695,
+          "sdrVocals": 6.941,
+          "sdrAcc": 9.635,
+          "vocalInAccDb": -11.321,
+          "vocalInAccFloorDb": -20.253,
+          "accInVocalsDb": -18.941,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 903
+        },
+        {
+          "tag": "23",
+          "vocalDb": -20.632,
+          "inputSnrDb": -3.041,
+          "sdrVocals": 10.569,
+          "sdrAcc": 13.61,
+          "vocalInAccDb": -14.358,
+          "vocalInAccFloorDb": -22.598,
+          "accInVocalsDb": -23.697,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 902
+        },
+        {
+          "tag": "24",
+          "vocalDb": -28.116,
+          "inputSnrDb": -11.31,
+          "sdrVocals": -1.183,
+          "sdrAcc": 10.127,
+          "vocalInAccDb": -1.935,
+          "vocalInAccFloorDb": -7.369,
+          "accInVocalsDb": -15.066,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 897
+        },
+        {
+          "tag": "25",
+          "vocalDb": -22.524,
+          "inputSnrDb": -3.466,
+          "sdrVocals": 12.083,
+          "sdrAcc": 15.549,
+          "vocalInAccDb": -17.516,
+          "vocalInAccFloorDb": -21.886,
+          "accInVocalsDb": -23.948,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 906
+        },
+        {
+          "tag": "26",
+          "vocalDb": -19.307,
+          "inputSnrDb": -0.234,
+          "sdrVocals": 7.056,
+          "sdrAcc": 7.289,
+          "vocalInAccDb": -12.409,
+          "vocalInAccFloorDb": -22.979,
+          "accInVocalsDb": -16.854,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 895
+        },
+        {
+          "tag": "27",
+          "vocalDb": -36.316,
+          "inputSnrDb": -22.028,
+          "sdrVocals": -0.115,
+          "sdrAcc": 21.913,
+          "vocalInAccDb": 0.478,
+          "vocalInAccFloorDb": -9.973,
+          "accInVocalsDb": -35.683,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 905
+        },
+        {
+          "tag": "28",
+          "vocalDb": -39.117,
+          "inputSnrDb": -23.906,
+          "sdrVocals": -3.997,
+          "sdrAcc": 19.909,
+          "vocalInAccDb": 1.907,
+          "vocalInAccFloorDb": 0.931,
+          "accInVocalsDb": -27.571,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 893
+        },
+        {
+          "tag": "29",
+          "vocalDb": -25.571,
+          "inputSnrDb": -6.647,
+          "sdrVocals": 10.004,
+          "sdrAcc": 16.65,
+          "vocalInAccDb": -12.096,
+          "vocalInAccFloorDb": -13.835,
+          "accInVocalsDb": -29.34,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 896
+        },
+        {
+          "tag": "30",
+          "vocalDb": -21.278,
+          "inputSnrDb": -5.334,
+          "sdrVocals": 4.434,
+          "sdrAcc": 9.767,
+          "vocalInAccDb": -7.49,
+          "vocalInAccFloorDb": -18.984,
+          "accInVocalsDb": -22.52,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 897
+        },
+        {
+          "tag": "31",
+          "vocalDb": -19.33,
+          "inputSnrDb": -1.86,
+          "sdrVocals": 10.834,
+          "sdrAcc": 12.695,
+          "vocalInAccDb": -15.428,
+          "vocalInAccFloorDb": -22.511,
+          "accInVocalsDb": -23.511,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 900
+        },
+        {
+          "tag": "32",
+          "vocalDb": -21.553,
+          "inputSnrDb": -2.528,
+          "sdrVocals": 6.926,
+          "sdrAcc": 9.454,
+          "vocalInAccDb": -10.478,
+          "vocalInAccFloorDb": -15.57,
+          "accInVocalsDb": -17.07,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 901
+        },
+        {
+          "tag": "33",
+          "vocalDb": -23.302,
+          "inputSnrDb": -6.656,
+          "sdrVocals": 7.829,
+          "sdrAcc": 14.485,
+          "vocalInAccDb": -10.939,
+          "vocalInAccFloorDb": -17.095,
+          "accInVocalsDb": -27.232,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 890
+        },
+        {
+          "tag": "34",
+          "vocalDb": -23.8,
+          "inputSnrDb": -2.423,
+          "sdrVocals": 10.1,
+          "sdrAcc": 12.523,
+          "vocalInAccDb": -16.213,
+          "vocalInAccFloorDb": -23.356,
+          "accInVocalsDb": -21.315,
+          "lengthOk": true,
+          "sumErr": 2.7008354663848877e-8,
+          "ms": 922
+        },
+        {
+          "tag": "35",
+          "vocalDb": -19.459,
+          "inputSnrDb": -3.361,
+          "sdrVocals": 9.298,
+          "sdrAcc": 12.659,
+          "vocalInAccDb": -14.792,
+          "vocalInAccFloorDb": -22.49,
+          "accInVocalsDb": -26.879,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 898
+        },
+        {
+          "tag": "36",
+          "vocalDb": -20.246,
+          "inputSnrDb": -5.29,
+          "sdrVocals": 0.252,
+          "sdrAcc": 5.541,
+          "vocalInAccDb": -0.007,
+          "vocalInAccFloorDb": -15.708,
+          "accInVocalsDb": -43.191,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 906
+        },
+        {
+          "tag": "37",
+          "vocalDb": -25.621,
+          "inputSnrDb": -9.662,
+          "sdrVocals": 4.153,
+          "sdrAcc": 13.816,
+          "vocalInAccDb": -7.423,
+          "vocalInAccFloorDb": -14.83,
+          "accInVocalsDb": -30.07,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 899
+        },
+        {
+          "tag": "38",
+          "vocalDb": -20.3,
+          "inputSnrDb": -5.018,
+          "sdrVocals": 4.319,
+          "sdrAcc": 9.337,
+          "vocalInAccDb": -8.136,
+          "vocalInAccFloorDb": -13.706,
+          "accInVocalsDb": -16.947,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 908
+        },
+        {
+          "tag": "39",
+          "vocalDb": -21.999,
+          "inputSnrDb": -4.649,
+          "sdrVocals": 5.236,
+          "sdrAcc": 9.886,
+          "vocalInAccDb": -7.909,
+          "vocalInAccFloorDb": -23.426,
+          "accInVocalsDb": -29.929,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 895
+        },
+        {
+          "tag": "40",
+          "vocalDb": -20.022,
+          "inputSnrDb": -3.027,
+          "sdrVocals": 5.366,
+          "sdrAcc": 8.394,
+          "vocalInAccDb": -8.916,
+          "vocalInAccFloorDb": -21.294,
+          "accInVocalsDb": -21.246,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 897
+        },
+        {
+          "tag": "41",
+          "vocalDb": -21.098,
+          "inputSnrDb": -4.457,
+          "sdrVocals": 3.819,
+          "sdrAcc": 8.276,
+          "vocalInAccDb": -7.163,
+          "vocalInAccFloorDb": -17.618,
+          "accInVocalsDb": -19.412,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 899
+        },
+        {
+          "tag": "42",
+          "vocalDb": -23.862,
+          "inputSnrDb": -3.768,
+          "sdrVocals": 7.778,
+          "sdrAcc": 11.546,
+          "vocalInAccDb": -13.06,
+          "vocalInAccFloorDb": -18.664,
+          "accInVocalsDb": -21.155,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 900
+        },
+        {
+          "tag": "43",
+          "vocalDb": -23.646,
+          "inputSnrDb": -7.075,
+          "sdrVocals": 7.62,
+          "sdrAcc": 14.695,
+          "vocalInAccDb": -13.48,
+          "vocalInAccFloorDb": -17.473,
+          "accInVocalsDb": -26.804,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 901
+        },
+        {
+          "tag": "44",
+          "vocalDb": -24.759,
+          "inputSnrDb": -3.965,
+          "sdrVocals": 9.285,
+          "sdrAcc": 13.249,
+          "vocalInAccDb": -14.403,
+          "vocalInAccFloorDb": -18.085,
+          "accInVocalsDb": -16.566,
+          "lengthOk": true,
+          "sumErr": 1.4901161193847656e-8,
+          "ms": 904
+        },
+        {
+          "tag": "45",
+          "vocalDb": -26.91,
+          "inputSnrDb": -8.857,
+          "sdrVocals": 3.138,
+          "sdrAcc": 11.995,
+          "vocalInAccDb": -4.505,
+          "vocalInAccFloorDb": -16.126,
+          "accInVocalsDb": -30.3,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 890
+        },
+        {
+          "tag": "46",
+          "vocalDb": -26.282,
+          "inputSnrDb": -8.906,
+          "sdrVocals": 6.567,
+          "sdrAcc": 15.473,
+          "vocalInAccDb": -8.43,
+          "vocalInAccFloorDb": -10.147,
+          "accInVocalsDb": -23.688,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 897
+        },
+        {
+          "tag": "47",
+          "vocalDb": -20.002,
+          "inputSnrDb": 0.429,
+          "sdrVocals": 9.822,
+          "sdrAcc": 9.393,
+          "vocalInAccDb": -17.884,
+          "vocalInAccFloorDb": -29.04,
+          "accInVocalsDb": -19.585,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 908
+        },
+        {
+          "tag": "48",
+          "vocalDb": -27.054,
+          "inputSnrDb": -7.505,
+          "sdrVocals": 5.306,
+          "sdrAcc": 12.811,
+          "vocalInAccDb": -8.59,
+          "vocalInAccFloorDb": -20.102,
+          "accInVocalsDb": -25.961,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 900
+        },
+        {
+          "tag": "49",
+          "vocalDb": -20.39,
+          "inputSnrDb": -2.251,
+          "sdrVocals": 7.11,
+          "sdrAcc": 9.361,
+          "vocalInAccDb": -11.132,
+          "vocalInAccFloorDb": -20.068,
+          "accInVocalsDb": -21.274,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 922
+        }
+      ]
+    },
+    "musdb48k": {
+      "sampleRate": 48000,
+      "tracks": 50,
+      "tracksWithVocals": 48,
+      "median": {
+        "sdrVocals": 6.631,
+        "sdrAcc": 11.546,
+        "inputSnrDb": -3.965,
+        "vocalInAccDb": -10.536,
+        "vocalInAccFloorDb": -19.362,
+        "accInVocalsDb": -23.516
+      },
+      "mean": {
+        "sdrVocals": 6.845,
+        "sdrAcc": 11.345999999999998
+      },
+      "allLengthsOk": true,
+      "maxSumErr": 2.9802322387695312e-8,
+      "rows": [
+        {
+          "tag": "00",
+          "vocalDb": -21.286,
+          "inputSnrDb": -3.737,
+          "sdrVocals": 9.909,
+          "sdrAcc": 13.647,
+          "vocalInAccDb": -16.089,
+          "vocalInAccFloorDb": -24.461,
+          "accInVocalsDb": -28.311,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1079
+        },
+        {
+          "tag": "01",
+          "vocalDb": -22.416,
+          "inputSnrDb": -1.116,
+          "sdrVocals": 6.595,
+          "sdrAcc": 7.711,
+          "vocalInAccDb": -10.536,
+          "vocalInAccFloorDb": -20.701,
+          "accInVocalsDb": -17.363,
+          "lengthOk": true,
+          "sumErr": 2.2351741790771484e-8,
+          "ms": 1059
+        },
+        {
+          "tag": "02",
+          "vocalDb": -20.461,
+          "inputSnrDb": -2.148,
+          "sdrVocals": 9.919,
+          "sdrAcc": 12.068,
+          "vocalInAccDb": -14.958,
+          "vocalInAccFloorDb": -19.589,
+          "accInVocalsDb": -22.821,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1080
+        },
+        {
+          "tag": "03",
+          "vocalDb": -24.954,
+          "inputSnrDb": -8.42,
+          "sdrVocals": 4.763,
+          "sdrAcc": 13.183,
+          "vocalInAccDb": -7.647,
+          "vocalInAccFloorDb": -10.318,
+          "accInVocalsDb": -21.241,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1065
+        },
+        {
+          "tag": "04",
+          "vocalDb": -23.424,
+          "inputSnrDb": -6.043,
+          "sdrVocals": 3.48,
+          "sdrAcc": 9.524,
+          "vocalInAccDb": -4.636,
+          "vocalInAccFloorDb": -15.174,
+          "accInVocalsDb": -25.113,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1072
+        },
+        {
+          "tag": "05",
+          "vocalDb": -23.201,
+          "inputSnrDb": -3.391,
+          "sdrVocals": 9.497,
+          "sdrAcc": 12.889,
+          "vocalInAccDb": -14.188,
+          "vocalInAccFloorDb": -21.866,
+          "accInVocalsDb": -24.036,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1063
+        },
+        {
+          "tag": "06",
+          "vocalDb": -25.846,
+          "inputSnrDb": -6.796,
+          "sdrVocals": 3.934,
+          "sdrAcc": 10.73,
+          "vocalInAccDb": -5.099,
+          "vocalInAccFloorDb": -12.596,
+          "accInVocalsDb": -28.33,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1097
+        },
+        {
+          "tag": "07",
+          "vocalDb": -23.837,
+          "inputSnrDb": -5.579,
+          "sdrVocals": 6.165,
+          "sdrAcc": 11.744,
+          "vocalInAccDb": -9.126,
+          "vocalInAccFloorDb": -16.167,
+          "accInVocalsDb": -25.119,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1092
+        },
+        {
+          "tag": "08",
+          "vocalDb": -24.667,
+          "inputSnrDb": -8.371,
+          "sdrVocals": 2.133,
+          "sdrAcc": 10.505,
+          "vocalInAccDb": -4.116,
+          "vocalInAccFloorDb": -19.69,
+          "accInVocalsDb": -24.646,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1105
+        },
+        {
+          "tag": "09",
+          "vocalDb": -19.286,
+          "inputSnrDb": 0.016,
+          "sdrVocals": 6.078,
+          "sdrAcc": 6.062,
+          "vocalInAccDb": -9.525,
+          "vocalInAccFloorDb": -19.864,
+          "accInVocalsDb": -14.65,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1120
+        },
+        {
+          "tag": "10",
+          "vocalDb": -25.889,
+          "inputSnrDb": -4.996,
+          "sdrVocals": 13.474,
+          "sdrAcc": 18.47,
+          "vocalInAccDb": -22.913,
+          "vocalInAccFloorDb": -20.953,
+          "accInVocalsDb": -24.115,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1110
+        },
+        {
+          "tag": "11",
+          "vocalDb": -21.603,
+          "inputSnrDb": -1.893,
+          "sdrVocals": 6.631,
+          "sdrAcc": 8.523,
+          "vocalInAccDb": -11.149,
+          "vocalInAccFloorDb": -22.008,
+          "accInVocalsDb": -16.389,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1105
+        },
+        {
+          "tag": "12",
+          "vocalDb": -19.395,
+          "inputSnrDb": -1.269,
+          "sdrVocals": 9.063,
+          "sdrAcc": 10.332,
+          "vocalInAccDb": -14.337,
+          "vocalInAccFloorDb": -17.078,
+          "accInVocalsDb": -15.798,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1100
+        },
+        {
+          "tag": "13",
+          "vocalDb": -21.401,
+          "inputSnrDb": -3.25,
+          "sdrVocals": 8.286,
+          "sdrAcc": 11.536,
+          "vocalInAccDb": -13.452,
+          "vocalInAccFloorDb": -18.257,
+          "accInVocalsDb": -23.697,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1132
+        },
+        {
+          "tag": "14",
+          "vocalDb": -22.748,
+          "inputSnrDb": -3.388,
+          "sdrVocals": 5.1,
+          "sdrAcc": 8.488,
+          "vocalInAccDb": -8.915,
+          "vocalInAccFloorDb": -14.641,
+          "accInVocalsDb": -17.203,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1106
+        },
+        {
+          "tag": "15",
+          "vocalDb": -22.618,
+          "inputSnrDb": -4.536,
+          "sdrVocals": 4.915,
+          "sdrAcc": 9.451,
+          "vocalInAccDb": -9.882,
+          "vocalInAccFloorDb": -19.362,
+          "accInVocalsDb": -18.826,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1126
+        },
+        {
+          "tag": "16",
+          "vocalDb": -24.603,
+          "inputSnrDb": -6.654,
+          "sdrVocals": 6.205,
+          "sdrAcc": 12.859,
+          "vocalInAccDb": -11.503,
+          "vocalInAccFloorDb": -21.082,
+          "accInVocalsDb": -24.736,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1110
+        },
+        {
+          "tag": "17",
+          "vocalDb": -19.984,
+          "inputSnrDb": -2.397,
+          "sdrVocals": 5.888,
+          "sdrAcc": 8.285,
+          "vocalInAccDb": -8.766,
+          "vocalInAccFloorDb": -21.017,
+          "accInVocalsDb": -21.327,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1095
+        },
+        {
+          "tag": "18",
+          "vocalDb": -24.36,
+          "inputSnrDb": -6.619,
+          "sdrVocals": 9.147,
+          "sdrAcc": 15.766,
+          "vocalInAccDb": -14.388,
+          "vocalInAccFloorDb": -20.378,
+          "accInVocalsDb": -28.204,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1069
+        },
+        {
+          "tag": "19",
+          "vocalDb": -29.919,
+          "inputSnrDb": -4.936,
+          "sdrVocals": 5.595,
+          "sdrAcc": 10.531,
+          "vocalInAccDb": -7.001,
+          "vocalInAccFloorDb": -16.366,
+          "accInVocalsDb": -27.788,
+          "lengthOk": true,
+          "sumErr": 1.4901161193847656e-8,
+          "ms": 1061
+        },
+        {
+          "tag": "20",
+          "vocalDb": -24.39,
+          "inputSnrDb": -6.011,
+          "sdrVocals": 5.726,
+          "sdrAcc": 11.737,
+          "vocalInAccDb": -9.255,
+          "vocalInAccFloorDb": -16.111,
+          "accInVocalsDb": -21.004,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1090
+        },
+        {
+          "tag": "21",
+          "vocalDb": -22.07,
+          "inputSnrDb": -0.961,
+          "sdrVocals": 11.378,
+          "sdrAcc": 12.339,
+          "vocalInAccDb": -15.664,
+          "vocalInAccFloorDb": -23.638,
+          "accInVocalsDb": -27.692,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1065
+        },
+        {
+          "tag": "22",
+          "vocalDb": -22.504,
+          "inputSnrDb": -2.695,
+          "sdrVocals": 6.941,
+          "sdrAcc": 9.636,
+          "vocalInAccDb": -11.154,
+          "vocalInAccFloorDb": -19.825,
+          "accInVocalsDb": -18.838,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1064
+        },
+        {
+          "tag": "23",
+          "vocalDb": -20.632,
+          "inputSnrDb": -3.041,
+          "sdrVocals": 10.569,
+          "sdrAcc": 13.61,
+          "vocalInAccDb": -14.391,
+          "vocalInAccFloorDb": -23.036,
+          "accInVocalsDb": -23.516,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1067
+        },
+        {
+          "tag": "24",
+          "vocalDb": -28.116,
+          "inputSnrDb": -11.31,
+          "sdrVocals": -1.184,
+          "sdrAcc": 10.126,
+          "vocalInAccDb": -1.874,
+          "vocalInAccFloorDb": -6.853,
+          "accInVocalsDb": -15.034,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1069
+        },
+        {
+          "tag": "25",
+          "vocalDb": -22.524,
+          "inputSnrDb": -3.466,
+          "sdrVocals": 12.083,
+          "sdrAcc": 15.549,
+          "vocalInAccDb": -17.26,
+          "vocalInAccFloorDb": -21.233,
+          "accInVocalsDb": -24.098,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1081
+        },
+        {
+          "tag": "26",
+          "vocalDb": -19.307,
+          "inputSnrDb": -0.234,
+          "sdrVocals": 7.055,
+          "sdrAcc": 7.289,
+          "vocalInAccDb": -12.389,
+          "vocalInAccFloorDb": -22.856,
+          "accInVocalsDb": -16.794,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1073
+        },
+        {
+          "tag": "27",
+          "vocalDb": -36.316,
+          "inputSnrDb": -22.028,
+          "sdrVocals": -0.116,
+          "sdrAcc": 21.912,
+          "vocalInAccDb": 0.443,
+          "vocalInAccFloorDb": -10.491,
+          "accInVocalsDb": -36.314,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1074
+        },
+        {
+          "tag": "28",
+          "vocalDb": -39.117,
+          "inputSnrDb": -23.906,
+          "sdrVocals": -3.998,
+          "sdrAcc": 19.908,
+          "vocalInAccDb": 1.48,
+          "vocalInAccFloorDb": 0.471,
+          "accInVocalsDb": -27.227,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1053
+        },
+        {
+          "tag": "29",
+          "vocalDb": -25.571,
+          "inputSnrDb": -6.647,
+          "sdrVocals": 10.004,
+          "sdrAcc": 16.65,
+          "vocalInAccDb": -11.114,
+          "vocalInAccFloorDb": -12.443,
+          "accInVocalsDb": -29.199,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1102
+        },
+        {
+          "tag": "30",
+          "vocalDb": -21.278,
+          "inputSnrDb": -5.334,
+          "sdrVocals": 4.434,
+          "sdrAcc": 9.767,
+          "vocalInAccDb": -7.494,
+          "vocalInAccFloorDb": -18.814,
+          "accInVocalsDb": -22.465,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1070
+        },
+        {
+          "tag": "31",
+          "vocalDb": -19.33,
+          "inputSnrDb": -1.86,
+          "sdrVocals": 10.835,
+          "sdrAcc": 12.695,
+          "vocalInAccDb": -15.362,
+          "vocalInAccFloorDb": -22.602,
+          "accInVocalsDb": -23.809,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1066
+        },
+        {
+          "tag": "32",
+          "vocalDb": -21.553,
+          "inputSnrDb": -2.528,
+          "sdrVocals": 6.926,
+          "sdrAcc": 9.454,
+          "vocalInAccDb": -10.295,
+          "vocalInAccFloorDb": -14.805,
+          "accInVocalsDb": -16.98,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1075
+        },
+        {
+          "tag": "33",
+          "vocalDb": -23.302,
+          "inputSnrDb": -6.656,
+          "sdrVocals": 7.828,
+          "sdrAcc": 14.485,
+          "vocalInAccDb": -10.963,
+          "vocalInAccFloorDb": -17.352,
+          "accInVocalsDb": -27.023,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1080
+        },
+        {
+          "tag": "34",
+          "vocalDb": -23.8,
+          "inputSnrDb": -2.423,
+          "sdrVocals": 10.1,
+          "sdrAcc": 12.523,
+          "vocalInAccDb": -16.161,
+          "vocalInAccFloorDb": -22.541,
+          "accInVocalsDb": -21.187,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1071
+        },
+        {
+          "tag": "35",
+          "vocalDb": -19.459,
+          "inputSnrDb": -3.361,
+          "sdrVocals": 9.298,
+          "sdrAcc": 12.659,
+          "vocalInAccDb": -14.689,
+          "vocalInAccFloorDb": -22.48,
+          "accInVocalsDb": -26.58,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1073
+        },
+        {
+          "tag": "36",
+          "vocalDb": -20.246,
+          "inputSnrDb": -5.289,
+          "sdrVocals": 0.252,
+          "sdrAcc": 5.541,
+          "vocalInAccDb": -0.004,
+          "vocalInAccFloorDb": -15.621,
+          "accInVocalsDb": -43.244,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1070
+        },
+        {
+          "tag": "37",
+          "vocalDb": -25.621,
+          "inputSnrDb": -9.662,
+          "sdrVocals": 4.153,
+          "sdrAcc": 13.816,
+          "vocalInAccDb": -7.442,
+          "vocalInAccFloorDb": -14.595,
+          "accInVocalsDb": -29.922,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1059
+        },
+        {
+          "tag": "38",
+          "vocalDb": -20.3,
+          "inputSnrDb": -5.018,
+          "sdrVocals": 4.319,
+          "sdrAcc": 9.337,
+          "vocalInAccDb": -8.116,
+          "vocalInAccFloorDb": -13.369,
+          "accInVocalsDb": -16.827,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1089
+        },
+        {
+          "tag": "39",
+          "vocalDb": -21.999,
+          "inputSnrDb": -4.649,
+          "sdrVocals": 5.236,
+          "sdrAcc": 9.886,
+          "vocalInAccDb": -7.898,
+          "vocalInAccFloorDb": -23.322,
+          "accInVocalsDb": -29.817,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1061
+        },
+        {
+          "tag": "40",
+          "vocalDb": -20.022,
+          "inputSnrDb": -3.027,
+          "sdrVocals": 5.366,
+          "sdrAcc": 8.394,
+          "vocalInAccDb": -8.871,
+          "vocalInAccFloorDb": -20.682,
+          "accInVocalsDb": -21.121,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1071
+        },
+        {
+          "tag": "41",
+          "vocalDb": -21.098,
+          "inputSnrDb": -4.457,
+          "sdrVocals": 3.818,
+          "sdrAcc": 8.276,
+          "vocalInAccDb": -7.137,
+          "vocalInAccFloorDb": -17.44,
+          "accInVocalsDb": -19.419,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1067
+        },
+        {
+          "tag": "42",
+          "vocalDb": -23.862,
+          "inputSnrDb": -3.768,
+          "sdrVocals": 7.778,
+          "sdrAcc": 11.546,
+          "vocalInAccDb": -13.061,
+          "vocalInAccFloorDb": -18.207,
+          "accInVocalsDb": -21.008,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1119
+        },
+        {
+          "tag": "43",
+          "vocalDb": -23.646,
+          "inputSnrDb": -7.075,
+          "sdrVocals": 7.62,
+          "sdrAcc": 14.695,
+          "vocalInAccDb": -13.297,
+          "vocalInAccFloorDb": -16.838,
+          "accInVocalsDb": -26.376,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1073
+        },
+        {
+          "tag": "44",
+          "vocalDb": -24.759,
+          "inputSnrDb": -3.965,
+          "sdrVocals": 9.285,
+          "sdrAcc": 13.249,
+          "vocalInAccDb": -14.433,
+          "vocalInAccFloorDb": -17.868,
+          "accInVocalsDb": -16.276,
+          "lengthOk": true,
+          "sumErr": 1.4901161193847656e-8,
+          "ms": 1059
+        },
+        {
+          "tag": "45",
+          "vocalDb": -26.91,
+          "inputSnrDb": -8.857,
+          "sdrVocals": 3.138,
+          "sdrAcc": 11.995,
+          "vocalInAccDb": -4.479,
+          "vocalInAccFloorDb": -16.056,
+          "accInVocalsDb": -30.221,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1086
+        },
+        {
+          "tag": "46",
+          "vocalDb": -26.282,
+          "inputSnrDb": -8.906,
+          "sdrVocals": 6.567,
+          "sdrAcc": 15.473,
+          "vocalInAccDb": -8.238,
+          "vocalInAccFloorDb": -9.956,
+          "accInVocalsDb": -23.603,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1065
+        },
+        {
+          "tag": "47",
+          "vocalDb": -20.002,
+          "inputSnrDb": 0.429,
+          "sdrVocals": 9.822,
+          "sdrAcc": 9.393,
+          "vocalInAccDb": -17.753,
+          "vocalInAccFloorDb": -28.168,
+          "accInVocalsDb": -19.373,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1101
+        },
+        {
+          "tag": "48",
+          "vocalDb": -27.054,
+          "inputSnrDb": -7.505,
+          "sdrVocals": 5.306,
+          "sdrAcc": 12.811,
+          "vocalInAccDb": -8.583,
+          "vocalInAccFloorDb": -20.075,
+          "accInVocalsDb": -25.912,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1070
+        },
+        {
+          "tag": "49",
+          "vocalDb": -20.39,
+          "inputSnrDb": -2.251,
+          "sdrVocals": 7.11,
+          "sdrAcc": 9.361,
+          "vocalInAccDb": -11.055,
+          "vocalInAccFloorDb": -19.485,
+          "accInVocalsDb": -21.03,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 1065
+        }
+      ]
+    },
+    "speed180": {
+      "seconds": 180,
+      "sampleRate": 44100,
+      "ms": 12864,
+      "rtf": 0.0715,
+      "footprintBeforeMB": 84,
+      "footprintPeakBeforeMB": 145,
+      "footprintAfterMB": 260,
+      "footprintPeakMB": 593,
+      "rendererRssBeforeMB": 165,
+      "rendererRssPeakMB": 851,
+      "rendererRssPeakDeltaMB": 685,
+      "inputAndOutputArraysMB": 182,
+      "jsHeapBeforeMB": 65,
+      "jsHeapPeakMB": 65,
+      "rafFrames": 1125,
+      "rafMaxGapMs": 16.7,
+      "rafFramesOver50ms": 0,
+      "maxProgressGapMs": 401,
+      "progressMonotonic": true,
+      "stages": [
+        "正在载入模型",
+        "正在分离人声",
+        "正在合成音轨"
+      ],
+      "lengthOk": true,
+      "maxSumErr": 2.9802322387695312e-8,
+      "memSeriesMsMB": [
+        [
+          52,
+          291
+        ],
+        [
+          440,
+          594
+        ],
+        [
+          848,
+          650
+        ],
+        [
+          1260,
+          682
+        ],
+        [
+          1670,
+          687
+        ],
+        [
+          2078,
+          691
+        ],
+        [
+          2473,
+          709
+        ],
+        [
+          2873,
+          722
+        ],
+        [
+          3287,
+          718
+        ],
+        [
+          3681,
+          735
+        ],
+        [
+          4084,
+          747
+        ],
+        [
+          4483,
+          743
+        ],
+        [
+          4883,
+          761
+        ],
+        [
+          5283,
+          757
+        ],
+        [
+          5689,
+          770
+        ],
+        [
+          6093,
+          787
+        ],
+        [
+          6500,
+          782
+        ],
+        [
+          6902,
+          794
+        ],
+        [
+          7307,
+          811
+        ],
+        [
+          7706,
+          807
+        ],
+        [
+          8108,
+          824
+        ],
+        [
+          8506,
+          837
+        ],
+        [
+          8895,
+          833
+        ],
+        [
+          9297,
+          851
+        ],
+        [
+          9690,
+          851
+        ],
+        [
+          10093,
+          807
+        ],
+        [
+          10482,
+          824
+        ],
+        [
+          10883,
+          820
+        ],
+        [
+          11266,
+          833
+        ],
+        [
+          11648,
+          776
+        ],
+        [
+          12043,
+          780
+        ],
+        [
+          12441,
+          793
+        ],
+        [
+          12844,
+          793
+        ]
+      ]
+    },
+    "speed180_48k": {
+      "seconds": 180,
+      "sampleRate": 48000,
+      "ms": 17610,
+      "rtf": 0.0978,
+      "footprintBeforeMB": 89,
+      "footprintPeakBeforeMB": 124,
+      "footprintAfterMB": 287,
+      "footprintPeakMB": 590,
+      "rendererRssBeforeMB": 175,
+      "rendererRssPeakMB": 820,
+      "rendererRssPeakDeltaMB": 646,
+      "inputAndOutputArraysMB": 198,
+      "jsHeapBeforeMB": 69,
+      "jsHeapPeakMB": 69,
+      "rafFrames": 1688,
+      "rafMaxGapMs": 16.7,
+      "rafFramesOver50ms": 0,
+      "maxProgressGapMs": 630,
+      "progressMonotonic": true,
+      "stages": [
+        "正在载入模型",
+        "正在分离人声",
+        "正在合成音轨"
+      ],
+      "lengthOk": true,
+      "maxSumErr": 2.9802322387695312e-8,
+      "memSeriesMsMB": [
+        [
+          0,
+          175
+        ],
+        [
+          581,
+          579
+        ],
+        [
+          1161,
+          663
+        ],
+        [
+          1728,
+          667
+        ],
+        [
+          2302,
+          673
+        ],
+        [
+          2878,
+          687
+        ],
+        [
+          3465,
+          703
+        ],
+        [
+          4040,
+          709
+        ],
+        [
+          4610,
+          716
+        ],
+        [
+          5188,
+          731
+        ],
+        [
+          5784,
+          740
+        ],
+        [
+          6360,
+          758
+        ],
+        [
+          6943,
+          762
+        ],
+        [
+          7527,
+          771
+        ],
+        [
+          8111,
+          789
+        ],
+        [
+          8691,
+          793
+        ],
+        [
+          9260,
+          745
+        ],
+        [
+          9823,
+          766
+        ],
+        [
+          10369,
+          770
+        ],
+        [
+          10943,
+          780
+        ],
+        [
+          11491,
+          787
+        ],
+        [
+          12037,
+          741
+        ],
+        [
+          12599,
+          751
+        ],
+        [
+          13157,
+          756
+        ],
+        [
+          13714,
+          774
+        ],
+        [
+          14267,
+          784
+        ],
+        [
+          14821,
+          788
+        ],
+        [
+          15375,
+          802
+        ],
+        [
+          15944,
+          816
+        ],
+        [
+          16521,
+          820
+        ],
+        [
+          17091,
+          771
+        ]
+      ]
+    },
+    "mem240": {
+      "seconds": 240,
+      "sampleRate": 44100,
+      "ms": 17257,
+      "rtf": 0.0719,
+      "footprintBeforeMB": 104,
+      "footprintPeakBeforeMB": 149,
+      "footprintAfterMB": 344,
+      "footprintPeakMB": 652,
+      "rendererRssBeforeMB": 190,
+      "rendererRssPeakMB": 896,
+      "rendererRssPeakDeltaMB": 706,
+      "inputAndOutputArraysMB": 242,
+      "jsHeapBeforeMB": 82,
+      "jsHeapPeakMB": 82,
+      "rafFrames": 1669,
+      "rafMaxGapMs": 16.7,
+      "rafFramesOver50ms": 0,
+      "maxProgressGapMs": 399,
+      "progressMonotonic": true,
+      "stages": [
+        "正在载入模型",
+        "正在分离人声",
+        "正在合成音轨"
+      ],
+      "lengthOk": true,
+      "maxSumErr": 2.9802322387695312e-8,
+      "memSeriesMsMB": [
+        [
+          0,
+          190
+        ],
+        [
+          577,
+          655
+        ],
+        [
+          1159,
+          678
+        ],
+        [
+          1739,
+          692
+        ],
+        [
+          2309,
+          709
+        ],
+        [
+          2891,
+          722
+        ],
+        [
+          3458,
+          736
+        ],
+        [
+          4042,
+          736
+        ],
+        [
+          4631,
+          744
+        ],
+        [
+          5208,
+          756
+        ],
+        [
+          5787,
+          769
+        ],
+        [
+          6354,
+          781
+        ],
+        [
+          6932,
+          794
+        ],
+        [
+          7508,
+          811
+        ],
+        [
+          8091,
+          824
+        ],
+        [
+          8623,
+          837
+        ],
+        [
+          9201,
+          850
+        ],
+        [
+          9757,
+          863
+        ],
+        [
+          10325,
+          863
+        ],
+        [
+          10888,
+          828
+        ],
+        [
+          11441,
+          770
+        ],
+        [
+          12009,
+          788
+        ],
+        [
+          12585,
+          801
+        ],
+        [
+          13149,
+          814
+        ],
+        [
+          13711,
+          827
+        ],
+        [
+          14293,
+          841
+        ],
+        [
+          14857,
+          854
+        ],
+        [
+          15418,
+          867
+        ],
+        [
+          15986,
+          867
+        ],
+        [
+          16549,
+          876
+        ],
+        [
+          17118,
+          896
+        ]
+      ]
+    },
+    "mem300_48k": {
+      "seconds": 300,
+      "sampleRate": 48000,
+      "ms": 29465,
+      "rtf": 0.0982,
+      "footprintBeforeMB": 133,
+      "footprintPeakBeforeMB": 172,
+      "footprintAfterMB": 403,
+      "footprintPeakMB": 738,
+      "rendererRssBeforeMB": 217,
+      "rendererRssPeakMB": 977,
+      "rendererRssPeakDeltaMB": 761,
+      "inputAndOutputArraysMB": 330,
+      "jsHeapBeforeMB": 117,
+      "jsHeapPeakMB": 117,
+      "rafFrames": 3233,
+      "rafMaxGapMs": 16.7,
+      "rafFramesOver50ms": 0,
+      "maxProgressGapMs": 619,
+      "progressMonotonic": true,
+      "stages": [
+        "正在载入模型",
+        "正在分离人声",
+        "正在合成音轨"
+      ],
+      "lengthOk": true,
+      "maxSumErr": 2.9802322387695312e-8,
+      "memSeriesMsMB": [
+        [
+          0,
+          217
+        ],
+        [
+          971,
+          684
+        ],
+        [
+          1959,
+          718
+        ],
+        [
+          2904,
+          756
+        ],
+        [
+          3879,
+          767
+        ],
+        [
+          4857,
+          785
+        ],
+        [
+          5834,
+          799
+        ],
+        [
+          6804,
+          821
+        ],
+        [
+          7780,
+          834
+        ],
+        [
+          8745,
+          852
+        ],
+        [
+          9698,
+          812
+        ],
+        [
+          10645,
+          839
+        ],
+        [
+          11583,
+          858
+        ],
+        [
+          12533,
+          810
+        ],
+        [
+          13475,
+          828
+        ],
+        [
+          14436,
+          843
+        ],
+        [
+          15367,
+          861
+        ],
+        [
+          16309,
+          879
+        ],
+        [
+          17274,
+          835
+        ],
+        [
+          18221,
+          856
+        ],
+        [
+          19167,
+          871
+        ],
+        [
+          20104,
+          899
+        ],
+        [
+          21060,
+          917
+        ],
+        [
+          22004,
+          931
+        ],
+        [
+          22945,
+          950
+        ],
+        [
+          23888,
+          964
+        ],
+        [
+          24829,
+          919
+        ],
+        [
+          25775,
+          945
+        ],
+        [
+          26721,
+          959
+        ],
+        [
+          27670,
+          977
+        ],
+        [
+          28614,
+          929
+        ]
+      ]
+    },
+    "cancel": {
+      "abortedAtFraction": 0.505,
+      "abortedAfterMs": 6568,
+      "errorName": "AbortError",
+      "promiseRejectedAfterAbortMs": 0.1,
+      "rendererCpuBeforeAbortPct": 10,
+      "rendererCpuSamplesAfterAbort": [
+        [
+          8.10009765625,
+          10
+        ],
+        [
+          69.10009765625,
+          6
+        ],
+        [
+          129.10009765625,
+          0
+        ],
+        [
+          189.10009765625,
+          0
+        ],
+        [
+          250.10009765625,
+          0
+        ],
+        [
+          310.10009765625,
+          0
+        ],
+        [
+          360.10009765625,
+          0
+        ],
+        [
+          411.10009765625,
+          0
+        ],
+        [
+          470.10009765625,
+          0
+        ],
+        [
+          529.10009765625,
+          0
+        ],
+        [
+          587.10009765625,
+          0
+        ],
+        [
+          646.10009765625,
+          0
+        ]
+      ],
+      "cpuBelow30PctAfterMs": 8.10009765625,
+      "rssBeforeMB": 168,
+      "rssPeakMB": 768,
+      "rssTwoSecondsAfterAbortMB": 443,
+      "alreadyAbortedSignal": "AbortError"
+    }
+  },
+  "45": {
+    "shapes": {
+      "stereo-0.5s-44k": {
+        "outChannels": [
+          2,
+          2
+        ],
+        "lengthOk": true,
+        "sampleRate": 44100,
+        "maxSumErr": 1.4901161193847656e-8,
+        "finite": true
+      },
+      "mono-3s-22k": {
+        "outChannels": [
+          2,
+          2
+        ],
+        "lengthOk": true,
+        "sampleRate": 22050,
+        "maxSumErr": 1.4901161193847656e-8,
+        "finite": true
+      },
+      "stereo-3s-48k": {
+        "outChannels": [
+          2,
+          2
+        ],
+        "lengthOk": true,
+        "sampleRate": 48000,
+        "maxSumErr": 1.4901161193847656e-8,
+        "finite": true
+      },
+      "mono-1sample-44k": {
+        "outChannels": [
+          2,
+          2
+        ],
+        "lengthOk": true,
+        "sampleRate": 44100,
+        "maxSumErr": 2.3283064365386963e-10,
+        "finite": true
+      }
+    },
+    "boundary": {
+      "shiftSamples": 7497,
+      "segmentOverlapCentersSec": [
+        10.3,
+        19.2,
+        28.2,
+        37.1
+      ],
+      "diffDbNearBoundaries": {
+        "median": -19.156,
+        "max": 1.939,
+        "windows": 120
+      },
+      "diffDbElsewhere": {
+        "median": -20.297,
+        "max": 1.178,
+        "windows": 288
+      },
+      "vocalsMaxSecondDifference": 0.40430032555013895,
+      "vocalsMaxSecondDifferenceAtSec": 13.6,
+      "thatPointDistanceToNearestOverlapCenterSec": 3.3
+    },
+    "diff": {
+      "demoNote": "reference for the demo variants = vocals from the same-render pair (lag 0, least-squares gain)",
+      "demo-same-render": {
+        "lagSamples": 0,
+        "gains": [
+          0.8557,
+          0.8595
+        ],
+        "quality": 0.99966,
+        "usable": true,
+        "ms": 153,
+        "lengthOk": true
+      },
+      "demo-acc-delay1234-x0.8-mp3-192k": {
+        "lagSamples": 1234,
+        "gains": [
+          1.1001,
+          1.1042
+        ],
+        "quality": 0.99964,
+        "usable": true,
+        "ms": 173,
+        "lengthOk": true,
+        "vocalSdr": 11.481
+      },
+      "demo-acc-delay1234-x0.8-wav": {
+        "lagSamples": 1234,
+        "gains": [
+          1.0696,
+          1.0744
+        ],
+        "quality": 0.99966,
+        "usable": true,
+        "ms": 175,
+        "lengthOk": true,
+        "vocalSdr": 72.153
+      },
+      "demo-acc-early1234-wav": {
+        "lagSamples": -1234,
+        "gains": [
+          0.8557,
+          0.8596
+        ],
+        "quality": 0.99966,
+        "usable": true,
+        "ms": 175,
+        "lengthOk": true,
+        "vocalSdr": 17.568
+      },
+      "mismatch-demo-vs-other-song": {
+        "lagSamples": -88176,
+        "gains": [
+          0.1494,
+          0.1622
+        ],
+        "quality": 0,
+        "usable": false,
+        "ms": 161,
+        "lengthOk": true
+      },
+      "musdb-real-vocal-acc-delay777-x1.3-mp3-128k": {
+        "lagSamples": 777,
+        "gains": [
+          0.7992,
+          0.8026
+        ],
+        "quality": 0.99919,
+        "usable": true,
+        "ms": 139,
+        "lengthOk": true,
+        "vocalSdr": 17.362
+      },
+      "mismatch-musdb-wrong-acc": {
+        "lagSamples": 87008,
+        "gains": [
+          -0.0138,
+          -0.0209
+        ],
+        "quality": 0,
+        "usable": false,
+        "ms": 135,
+        "lengthOk": true,
+        "vocalSdr": -1.618
+      },
+      "musdb-acc-speed-drift-200ppm": {
+        "lagSamples": -120,
+        "gains": [
+          0.2018,
+          0.1697
+        ],
+        "quality": 0,
+        "usable": false,
+        "ms": 137,
+        "lengthOk": true,
+        "vocalSdr": -1.46
+      },
+      "musdb-real-vocal-model-separate-for-comparison": {
+        "vocalSdr": 7.528
+      }
+    },
+    "diffscan": {
+      "pairs": 48,
+      "matched": {
+        "minQuality": 0.9904369261489273,
+        "medianQuality": 0.9994736783484469,
+        "lagsCorrect": 48,
+        "usable": 48,
+        "medianVocalSdr": 16.627,
+        "minVocalSdr": 9.88
+      },
+      "matchedVocalsPlus9_5dB": {
+        "minQuality": 0.9459545457727437,
+        "usable": 48
+      },
+      "mismatched": {
+        "maxQuality": 0,
+        "usable": 0
+      },
+      "rows": [
+        {
+          "tag": "00",
+          "inputSnrDb": -3.737,
+          "quality": 0.9991119936088059,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 12.986,
+          "loudVocalsQuality": 0.9988093210838641,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "01",
+          "inputSnrDb": -1.116,
+          "quality": 0.9988882011204807,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 15,
+          "loudVocalsQuality": 0.9985491682132128,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "02",
+          "inputSnrDb": -2.148,
+          "quality": 0.9984409428419937,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 15.707,
+          "loudVocalsQuality": 0.997046991150291,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "03",
+          "inputSnrDb": -8.42,
+          "quality": 0.9997508766583753,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 17.037,
+          "loudVocalsQuality": 0.999018622781056,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "04",
+          "inputSnrDb": -6.044,
+          "quality": 0.9994994297778828,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 14.949,
+          "loudVocalsQuality": 0.9993200376640287,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "05",
+          "inputSnrDb": -3.392,
+          "quality": 0.9994976266511577,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 14.432,
+          "loudVocalsQuality": 0.9994220997145462,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "06",
+          "inputSnrDb": -6.796,
+          "quality": 0.998592823258923,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 14.955,
+          "loudVocalsQuality": 0.9954697903582184,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "07",
+          "inputSnrDb": -5.579,
+          "quality": 0.999863104557287,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 19.828,
+          "loudVocalsQuality": 0.9997699261280354,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "08",
+          "inputSnrDb": -8.371,
+          "quality": 0.9989627892245176,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 10.533,
+          "loudVocalsQuality": 0.998840511811567,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "09",
+          "inputSnrDb": 0.016,
+          "quality": 0.997869917323456,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 19.339,
+          "loudVocalsQuality": 0.9948496259385337,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "10",
+          "inputSnrDb": -4.996,
+          "quality": 0.9999228238776243,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 26.973,
+          "loudVocalsQuality": 0.9997084874876265,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "11",
+          "inputSnrDb": -1.893,
+          "quality": 0.9994368759559747,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 15.718,
+          "loudVocalsQuality": 0.9992687184329955,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "12",
+          "inputSnrDb": -1.269,
+          "quality": 0.9993913439819837,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 19.289,
+          "loudVocalsQuality": 0.9989103715598806,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "13",
+          "inputSnrDb": -3.25,
+          "quality": 0.9990729364057881,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 14.691,
+          "loudVocalsQuality": 0.99855032643358,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "14",
+          "inputSnrDb": -3.388,
+          "quality": 0.9983284278209811,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 11.942,
+          "loudVocalsQuality": 0.9953241263021267,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "15",
+          "inputSnrDb": -4.537,
+          "quality": 0.9904369261489273,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 12.978,
+          "loudVocalsQuality": 0.9459545457727437,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "16",
+          "inputSnrDb": -6.654,
+          "quality": 0.9997333687858729,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 16.627,
+          "loudVocalsQuality": 0.9990263344679349,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "17",
+          "inputSnrDb": -2.397,
+          "quality": 0.9991444155134803,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 17.085,
+          "loudVocalsQuality": 0.9990102782674843,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "18",
+          "inputSnrDb": -6.619,
+          "quality": 0.9996596625691523,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 16.647,
+          "loudVocalsQuality": 0.9995331065466355,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "19",
+          "inputSnrDb": -4.936,
+          "quality": 0.9989535533130819,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 14.954,
+          "loudVocalsQuality": 0.9950405504928778,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "20",
+          "inputSnrDb": -6.011,
+          "quality": 0.9988211870154132,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 13.385,
+          "loudVocalsQuality": 0.9983860402423036,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "21",
+          "inputSnrDb": -0.961,
+          "quality": 0.9997604941967694,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 22.688,
+          "loudVocalsQuality": 0.9996320583180076,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "22",
+          "inputSnrDb": -2.695,
+          "quality": 0.9993006898462454,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 15.514,
+          "loudVocalsQuality": 0.9987191695514933,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "23",
+          "inputSnrDb": -3.041,
+          "quality": 0.9996577850337421,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 19.453,
+          "loudVocalsQuality": 0.9995443167133499,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "24",
+          "inputSnrDb": -11.31,
+          "quality": 0.9996773983314916,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 12.785,
+          "loudVocalsQuality": 0.9995818228466278,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "25",
+          "inputSnrDb": -3.466,
+          "quality": 0.9995704007370739,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 20.859,
+          "loudVocalsQuality": 0.9993799339716886,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "26",
+          "inputSnrDb": -0.234,
+          "quality": 0.9994736783484469,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 23.452,
+          "loudVocalsQuality": 0.9992756492838445,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "29",
+          "inputSnrDb": -6.647,
+          "quality": 0.9995479009242726,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 17.682,
+          "loudVocalsQuality": 0.9988921195710175,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "30",
+          "inputSnrDb": -5.334,
+          "quality": 0.999613829550762,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 17.081,
+          "loudVocalsQuality": 0.9994252398766497,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "31",
+          "inputSnrDb": -1.86,
+          "quality": 0.9997637164818678,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 26.827,
+          "loudVocalsQuality": 0.9996194277251894,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "32",
+          "inputSnrDb": -2.528,
+          "quality": 0.9995693384685929,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 20.015,
+          "loudVocalsQuality": 0.998180176834598,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "33",
+          "inputSnrDb": -6.656,
+          "quality": 0.9996553790680696,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 11.581,
+          "loudVocalsQuality": 0.9995354075649038,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "34",
+          "inputSnrDb": -2.423,
+          "quality": 0.9995035298090776,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 17.562,
+          "loudVocalsQuality": 0.9989381895198753,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "35",
+          "inputSnrDb": -3.361,
+          "quality": 0.9993067235656553,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 15.922,
+          "loudVocalsQuality": 0.9992683817063658,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "36",
+          "inputSnrDb": -5.29,
+          "quality": 0.9973810302962408,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 9.88,
+          "loudVocalsQuality": 0.9827963789965221,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "37",
+          "inputSnrDb": -9.662,
+          "quality": 0.9995729726156254,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 16.547,
+          "loudVocalsQuality": 0.9994211176036372,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "38",
+          "inputSnrDb": -5.018,
+          "quality": 0.9996406343367438,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 22.39,
+          "loudVocalsQuality": 0.9992972958995476,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "39",
+          "inputSnrDb": -4.649,
+          "quality": 0.9990959522025884,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 17.07,
+          "loudVocalsQuality": 0.9958882521164013,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "40",
+          "inputSnrDb": -3.027,
+          "quality": 0.9974487922215421,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 11.013,
+          "loudVocalsQuality": 0.9955029723527531,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "41",
+          "inputSnrDb": -4.457,
+          "quality": 0.9995646353338177,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 16.589,
+          "loudVocalsQuality": 0.9992020430929797,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "42",
+          "inputSnrDb": -3.768,
+          "quality": 0.9998210523627871,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 22.389,
+          "loudVocalsQuality": 0.9996475477335922,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "43",
+          "inputSnrDb": -7.075,
+          "quality": 0.9996673475141055,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 15.562,
+          "loudVocalsQuality": 0.9994798717656725,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "44",
+          "inputSnrDb": -3.965,
+          "quality": 0.9997858950175921,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 20.31,
+          "loudVocalsQuality": 0.9990791355328195,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "45",
+          "inputSnrDb": -8.857,
+          "quality": 0.9991617633694916,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 11.427,
+          "loudVocalsQuality": 0.9982351680418047,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "46",
+          "inputSnrDb": -8.906,
+          "quality": 0.9991716395769923,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 16.863,
+          "loudVocalsQuality": 0.9967701261922712,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "47",
+          "inputSnrDb": 0.429,
+          "quality": 0.999156065829078,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 20.534,
+          "loudVocalsQuality": 0.9987680395394959,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "48",
+          "inputSnrDb": -7.505,
+          "quality": 0.9987758613557356,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 12.465,
+          "loudVocalsQuality": 0.9956898738535536,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "49",
+          "inputSnrDb": -2.251,
+          "quality": 0.9990667451342761,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 18.744,
+          "loudVocalsQuality": 0.9987657254213282,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        }
+      ]
+    },
+    "musdb44k": {
+      "sampleRate": 44100,
+      "tracks": 50,
+      "tracksWithVocals": 48,
+      "median": {
+        "sdrVocals": 6.631,
+        "sdrAcc": 11.546,
+        "inputSnrDb": -3.965,
+        "vocalInAccDb": -10.594,
+        "vocalInAccFloorDb": -19.804,
+        "accInVocalsDb": -23.511
+      },
+      "mean": {
+        "sdrVocals": 6.845,
+        "sdrAcc": 11.345999999999998
+      },
+      "allLengthsOk": true,
+      "maxSumErr": 2.9802322387695312e-8,
+      "rows": [
+        {
+          "tag": "00",
+          "vocalDb": -21.286,
+          "inputSnrDb": -3.737,
+          "sdrVocals": 9.909,
+          "sdrAcc": 13.647,
+          "vocalInAccDb": -16.184,
+          "vocalInAccFloorDb": -25.483,
+          "accInVocalsDb": -28.516,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 883
+        },
+        {
+          "tag": "01",
+          "vocalDb": -22.416,
+          "inputSnrDb": -1.116,
+          "sdrVocals": 6.595,
+          "sdrAcc": 7.711,
+          "vocalInAccDb": -10.594,
+          "vocalInAccFloorDb": -21.311,
+          "accInVocalsDb": -17.366,
+          "lengthOk": true,
+          "sumErr": 1.4901161193847656e-8,
+          "ms": 841
+        },
+        {
+          "tag": "02",
+          "vocalDb": -20.461,
+          "inputSnrDb": -2.148,
+          "sdrVocals": 9.919,
+          "sdrAcc": 12.067,
+          "vocalInAccDb": -15.169,
+          "vocalInAccFloorDb": -20.334,
+          "accInVocalsDb": -22.706,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 838
+        },
+        {
+          "tag": "03",
+          "vocalDb": -24.954,
+          "inputSnrDb": -8.42,
+          "sdrVocals": 4.762,
+          "sdrAcc": 13.182,
+          "vocalInAccDb": -6.683,
+          "vocalInAccFloorDb": -8.722,
+          "accInVocalsDb": -21.667,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 841
+        },
+        {
+          "tag": "04",
+          "vocalDb": -23.424,
+          "inputSnrDb": -6.044,
+          "sdrVocals": 3.48,
+          "sdrAcc": 9.524,
+          "vocalInAccDb": -4.665,
+          "vocalInAccFloorDb": -15.142,
+          "accInVocalsDb": -25.139,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 842
+        },
+        {
+          "tag": "05",
+          "vocalDb": -23.201,
+          "inputSnrDb": -3.392,
+          "sdrVocals": 9.497,
+          "sdrAcc": 12.888,
+          "vocalInAccDb": -13.992,
+          "vocalInAccFloorDb": -21.373,
+          "accInVocalsDb": -24.141,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 832
+        },
+        {
+          "tag": "06",
+          "vocalDb": -25.846,
+          "inputSnrDb": -6.796,
+          "sdrVocals": 3.934,
+          "sdrAcc": 10.73,
+          "vocalInAccDb": -5.098,
+          "vocalInAccFloorDb": -12.48,
+          "accInVocalsDb": -28.481,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 845
+        },
+        {
+          "tag": "07",
+          "vocalDb": -23.837,
+          "inputSnrDb": -5.579,
+          "sdrVocals": 6.165,
+          "sdrAcc": 11.744,
+          "vocalInAccDb": -9.181,
+          "vocalInAccFloorDb": -16.233,
+          "accInVocalsDb": -25.403,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 839
+        },
+        {
+          "tag": "08",
+          "vocalDb": -24.667,
+          "inputSnrDb": -8.371,
+          "sdrVocals": 2.133,
+          "sdrAcc": 10.505,
+          "vocalInAccDb": -4.149,
+          "vocalInAccFloorDb": -19.846,
+          "accInVocalsDb": -24.714,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 843
+        },
+        {
+          "tag": "09",
+          "vocalDb": -19.286,
+          "inputSnrDb": 0.016,
+          "sdrVocals": 6.078,
+          "sdrAcc": 6.062,
+          "vocalInAccDb": -9.594,
+          "vocalInAccFloorDb": -19.804,
+          "accInVocalsDb": -14.751,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 836
+        },
+        {
+          "tag": "10",
+          "vocalDb": -25.889,
+          "inputSnrDb": -4.996,
+          "sdrVocals": 13.474,
+          "sdrAcc": 18.47,
+          "vocalInAccDb": -21.743,
+          "vocalInAccFloorDb": -20.689,
+          "accInVocalsDb": -24.453,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 843
+        },
+        {
+          "tag": "11",
+          "vocalDb": -21.603,
+          "inputSnrDb": -1.893,
+          "sdrVocals": 6.631,
+          "sdrAcc": 8.523,
+          "vocalInAccDb": -11.193,
+          "vocalInAccFloorDb": -22.443,
+          "accInVocalsDb": -16.454,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 834
+        },
+        {
+          "tag": "12",
+          "vocalDb": -19.395,
+          "inputSnrDb": -1.269,
+          "sdrVocals": 9.063,
+          "sdrAcc": 10.332,
+          "vocalInAccDb": -14.525,
+          "vocalInAccFloorDb": -17.527,
+          "accInVocalsDb": -15.93,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 837
+        },
+        {
+          "tag": "13",
+          "vocalDb": -21.401,
+          "inputSnrDb": -3.25,
+          "sdrVocals": 8.286,
+          "sdrAcc": 11.536,
+          "vocalInAccDb": -14.348,
+          "vocalInAccFloorDb": -21.781,
+          "accInVocalsDb": -23.606,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 840
+        },
+        {
+          "tag": "14",
+          "vocalDb": -22.748,
+          "inputSnrDb": -3.388,
+          "sdrVocals": 5.1,
+          "sdrAcc": 8.488,
+          "vocalInAccDb": -8.931,
+          "vocalInAccFloorDb": -14.542,
+          "accInVocalsDb": -17.225,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 840
+        },
+        {
+          "tag": "15",
+          "vocalDb": -22.618,
+          "inputSnrDb": -4.537,
+          "sdrVocals": 4.914,
+          "sdrAcc": 9.451,
+          "vocalInAccDb": -9.906,
+          "vocalInAccFloorDb": -19.31,
+          "accInVocalsDb": -18.874,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 847
+        },
+        {
+          "tag": "16",
+          "vocalDb": -24.603,
+          "inputSnrDb": -6.654,
+          "sdrVocals": 6.205,
+          "sdrAcc": 12.859,
+          "vocalInAccDb": -11.616,
+          "vocalInAccFloorDb": -21.717,
+          "accInVocalsDb": -24.748,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 837
+        },
+        {
+          "tag": "17",
+          "vocalDb": -19.984,
+          "inputSnrDb": -2.397,
+          "sdrVocals": 5.888,
+          "sdrAcc": 8.286,
+          "vocalInAccDb": -8.82,
+          "vocalInAccFloorDb": -21.519,
+          "accInVocalsDb": -21.463,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 842
+        },
+        {
+          "tag": "18",
+          "vocalDb": -24.36,
+          "inputSnrDb": -6.619,
+          "sdrVocals": 9.146,
+          "sdrAcc": 15.765,
+          "vocalInAccDb": -14.523,
+          "vocalInAccFloorDb": -21.285,
+          "accInVocalsDb": -28.158,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 835
+        },
+        {
+          "tag": "19",
+          "vocalDb": -29.919,
+          "inputSnrDb": -4.936,
+          "sdrVocals": 5.595,
+          "sdrAcc": 10.531,
+          "vocalInAccDb": -7.091,
+          "vocalInAccFloorDb": -16.969,
+          "accInVocalsDb": -28.086,
+          "lengthOk": true,
+          "sumErr": 1.4901161193847656e-8,
+          "ms": 840
+        },
+        {
+          "tag": "20",
+          "vocalDb": -24.39,
+          "inputSnrDb": -6.011,
+          "sdrVocals": 5.726,
+          "sdrAcc": 11.737,
+          "vocalInAccDb": -9.249,
+          "vocalInAccFloorDb": -16.682,
+          "accInVocalsDb": -21.062,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 850
+        },
+        {
+          "tag": "21",
+          "vocalDb": -22.07,
+          "inputSnrDb": -0.961,
+          "sdrVocals": 11.379,
+          "sdrAcc": 12.34,
+          "vocalInAccDb": -15.776,
+          "vocalInAccFloorDb": -23.667,
+          "accInVocalsDb": -27.431,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 845
+        },
+        {
+          "tag": "22",
+          "vocalDb": -22.504,
+          "inputSnrDb": -2.695,
+          "sdrVocals": 6.941,
+          "sdrAcc": 9.635,
+          "vocalInAccDb": -11.321,
+          "vocalInAccFloorDb": -20.253,
+          "accInVocalsDb": -18.941,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 844
+        },
+        {
+          "tag": "23",
+          "vocalDb": -20.632,
+          "inputSnrDb": -3.041,
+          "sdrVocals": 10.569,
+          "sdrAcc": 13.61,
+          "vocalInAccDb": -14.358,
+          "vocalInAccFloorDb": -22.598,
+          "accInVocalsDb": -23.697,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 835
+        },
+        {
+          "tag": "24",
+          "vocalDb": -28.116,
+          "inputSnrDb": -11.31,
+          "sdrVocals": -1.183,
+          "sdrAcc": 10.127,
+          "vocalInAccDb": -1.935,
+          "vocalInAccFloorDb": -7.369,
+          "accInVocalsDb": -15.066,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 838
+        },
+        {
+          "tag": "25",
+          "vocalDb": -22.524,
+          "inputSnrDb": -3.466,
+          "sdrVocals": 12.083,
+          "sdrAcc": 15.549,
+          "vocalInAccDb": -17.516,
+          "vocalInAccFloorDb": -21.886,
+          "accInVocalsDb": -23.948,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 833
+        },
+        {
+          "tag": "26",
+          "vocalDb": -19.307,
+          "inputSnrDb": -0.234,
+          "sdrVocals": 7.056,
+          "sdrAcc": 7.289,
+          "vocalInAccDb": -12.409,
+          "vocalInAccFloorDb": -22.979,
+          "accInVocalsDb": -16.854,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 838
+        },
+        {
+          "tag": "27",
+          "vocalDb": -36.316,
+          "inputSnrDb": -22.028,
+          "sdrVocals": -0.115,
+          "sdrAcc": 21.913,
+          "vocalInAccDb": 0.478,
+          "vocalInAccFloorDb": -9.973,
+          "accInVocalsDb": -35.683,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 847
+        },
+        {
+          "tag": "28",
+          "vocalDb": -39.117,
+          "inputSnrDb": -23.906,
+          "sdrVocals": -3.997,
+          "sdrAcc": 19.909,
+          "vocalInAccDb": 1.907,
+          "vocalInAccFloorDb": 0.931,
+          "accInVocalsDb": -27.571,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 839
+        },
+        {
+          "tag": "29",
+          "vocalDb": -25.571,
+          "inputSnrDb": -6.647,
+          "sdrVocals": 10.004,
+          "sdrAcc": 16.65,
+          "vocalInAccDb": -12.096,
+          "vocalInAccFloorDb": -13.835,
+          "accInVocalsDb": -29.34,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 844
+        },
+        {
+          "tag": "30",
+          "vocalDb": -21.278,
+          "inputSnrDb": -5.334,
+          "sdrVocals": 4.434,
+          "sdrAcc": 9.767,
+          "vocalInAccDb": -7.49,
+          "vocalInAccFloorDb": -18.984,
+          "accInVocalsDb": -22.52,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 836
+        },
+        {
+          "tag": "31",
+          "vocalDb": -19.33,
+          "inputSnrDb": -1.86,
+          "sdrVocals": 10.834,
+          "sdrAcc": 12.695,
+          "vocalInAccDb": -15.428,
+          "vocalInAccFloorDb": -22.511,
+          "accInVocalsDb": -23.511,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 832
+        },
+        {
+          "tag": "32",
+          "vocalDb": -21.553,
+          "inputSnrDb": -2.528,
+          "sdrVocals": 6.926,
+          "sdrAcc": 9.454,
+          "vocalInAccDb": -10.478,
+          "vocalInAccFloorDb": -15.57,
+          "accInVocalsDb": -17.07,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 836
+        },
+        {
+          "tag": "33",
+          "vocalDb": -23.302,
+          "inputSnrDb": -6.656,
+          "sdrVocals": 7.829,
+          "sdrAcc": 14.485,
+          "vocalInAccDb": -10.939,
+          "vocalInAccFloorDb": -17.095,
+          "accInVocalsDb": -27.232,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 831
+        },
+        {
+          "tag": "34",
+          "vocalDb": -23.8,
+          "inputSnrDb": -2.423,
+          "sdrVocals": 10.1,
+          "sdrAcc": 12.523,
+          "vocalInAccDb": -16.213,
+          "vocalInAccFloorDb": -23.356,
+          "accInVocalsDb": -21.315,
+          "lengthOk": true,
+          "sumErr": 2.7008354663848877e-8,
+          "ms": 848
+        },
+        {
+          "tag": "35",
+          "vocalDb": -19.459,
+          "inputSnrDb": -3.361,
+          "sdrVocals": 9.298,
+          "sdrAcc": 12.659,
+          "vocalInAccDb": -14.792,
+          "vocalInAccFloorDb": -22.49,
+          "accInVocalsDb": -26.879,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 838
+        },
+        {
+          "tag": "36",
+          "vocalDb": -20.246,
+          "inputSnrDb": -5.29,
+          "sdrVocals": 0.252,
+          "sdrAcc": 5.541,
+          "vocalInAccDb": -0.007,
+          "vocalInAccFloorDb": -15.708,
+          "accInVocalsDb": -43.191,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 849
+        },
+        {
+          "tag": "37",
+          "vocalDb": -25.621,
+          "inputSnrDb": -9.662,
+          "sdrVocals": 4.153,
+          "sdrAcc": 13.816,
+          "vocalInAccDb": -7.423,
+          "vocalInAccFloorDb": -14.83,
+          "accInVocalsDb": -30.07,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 834
+        },
+        {
+          "tag": "38",
+          "vocalDb": -20.3,
+          "inputSnrDb": -5.018,
+          "sdrVocals": 4.319,
+          "sdrAcc": 9.337,
+          "vocalInAccDb": -8.136,
+          "vocalInAccFloorDb": -13.706,
+          "accInVocalsDb": -16.947,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 837
+        },
+        {
+          "tag": "39",
+          "vocalDb": -21.999,
+          "inputSnrDb": -4.649,
+          "sdrVocals": 5.236,
+          "sdrAcc": 9.886,
+          "vocalInAccDb": -7.909,
+          "vocalInAccFloorDb": -23.426,
+          "accInVocalsDb": -29.929,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 832
+        },
+        {
+          "tag": "40",
+          "vocalDb": -20.022,
+          "inputSnrDb": -3.027,
+          "sdrVocals": 5.366,
+          "sdrAcc": 8.394,
+          "vocalInAccDb": -8.916,
+          "vocalInAccFloorDb": -21.294,
+          "accInVocalsDb": -21.246,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 838
+        },
+        {
+          "tag": "41",
+          "vocalDb": -21.098,
+          "inputSnrDb": -4.457,
+          "sdrVocals": 3.819,
+          "sdrAcc": 8.276,
+          "vocalInAccDb": -7.163,
+          "vocalInAccFloorDb": -17.618,
+          "accInVocalsDb": -19.412,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 847
+        },
+        {
+          "tag": "42",
+          "vocalDb": -23.862,
+          "inputSnrDb": -3.768,
+          "sdrVocals": 7.778,
+          "sdrAcc": 11.546,
+          "vocalInAccDb": -13.06,
+          "vocalInAccFloorDb": -18.664,
+          "accInVocalsDb": -21.155,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 836
+        },
+        {
+          "tag": "43",
+          "vocalDb": -23.646,
+          "inputSnrDb": -7.075,
+          "sdrVocals": 7.62,
+          "sdrAcc": 14.695,
+          "vocalInAccDb": -13.48,
+          "vocalInAccFloorDb": -17.473,
+          "accInVocalsDb": -26.804,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 844
+        },
+        {
+          "tag": "44",
+          "vocalDb": -24.759,
+          "inputSnrDb": -3.965,
+          "sdrVocals": 9.285,
+          "sdrAcc": 13.249,
+          "vocalInAccDb": -14.403,
+          "vocalInAccFloorDb": -18.085,
+          "accInVocalsDb": -16.566,
+          "lengthOk": true,
+          "sumErr": 1.4901161193847656e-8,
+          "ms": 834
+        },
+        {
+          "tag": "45",
+          "vocalDb": -26.91,
+          "inputSnrDb": -8.857,
+          "sdrVocals": 3.138,
+          "sdrAcc": 11.995,
+          "vocalInAccDb": -4.505,
+          "vocalInAccFloorDb": -16.126,
+          "accInVocalsDb": -30.3,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 841
+        },
+        {
+          "tag": "46",
+          "vocalDb": -26.282,
+          "inputSnrDb": -8.906,
+          "sdrVocals": 6.567,
+          "sdrAcc": 15.473,
+          "vocalInAccDb": -8.43,
+          "vocalInAccFloorDb": -10.147,
+          "accInVocalsDb": -23.688,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 838
+        },
+        {
+          "tag": "47",
+          "vocalDb": -20.002,
+          "inputSnrDb": 0.429,
+          "sdrVocals": 9.822,
+          "sdrAcc": 9.393,
+          "vocalInAccDb": -17.884,
+          "vocalInAccFloorDb": -29.04,
+          "accInVocalsDb": -19.585,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 833
+        },
+        {
+          "tag": "48",
+          "vocalDb": -27.054,
+          "inputSnrDb": -7.505,
+          "sdrVocals": 5.306,
+          "sdrAcc": 12.811,
+          "vocalInAccDb": -8.59,
+          "vocalInAccFloorDb": -20.102,
+          "accInVocalsDb": -25.961,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 845
+        },
+        {
+          "tag": "49",
+          "vocalDb": -20.39,
+          "inputSnrDb": -2.251,
+          "sdrVocals": 7.11,
+          "sdrAcc": 9.361,
+          "vocalInAccDb": -11.132,
+          "vocalInAccFloorDb": -20.068,
+          "accInVocalsDb": -21.274,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 837
+        }
+      ]
+    },
+    "musdb48k": {
+      "sampleRate": 48000,
+      "tracks": 50,
+      "tracksWithVocals": 48,
+      "median": {
+        "sdrVocals": 6.631,
+        "sdrAcc": 11.546,
+        "inputSnrDb": -3.965,
+        "vocalInAccDb": -10.536,
+        "vocalInAccFloorDb": -19.362,
+        "accInVocalsDb": -23.516
+      },
+      "mean": {
+        "sdrVocals": 6.845,
+        "sdrAcc": 11.345999999999998
+      },
+      "allLengthsOk": true,
+      "maxSumErr": 2.9802322387695312e-8,
+      "rows": [
+        {
+          "tag": "00",
+          "vocalDb": -21.286,
+          "inputSnrDb": -3.737,
+          "sdrVocals": 9.909,
+          "sdrAcc": 13.647,
+          "vocalInAccDb": -16.089,
+          "vocalInAccFloorDb": -24.461,
+          "accInVocalsDb": -28.311,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 965
+        },
+        {
+          "tag": "01",
+          "vocalDb": -22.416,
+          "inputSnrDb": -1.116,
+          "sdrVocals": 6.595,
+          "sdrAcc": 7.711,
+          "vocalInAccDb": -10.536,
+          "vocalInAccFloorDb": -20.701,
+          "accInVocalsDb": -17.363,
+          "lengthOk": true,
+          "sumErr": 2.2351741790771484e-8,
+          "ms": 924
+        },
+        {
+          "tag": "02",
+          "vocalDb": -20.461,
+          "inputSnrDb": -2.148,
+          "sdrVocals": 9.919,
+          "sdrAcc": 12.068,
+          "vocalInAccDb": -14.958,
+          "vocalInAccFloorDb": -19.589,
+          "accInVocalsDb": -22.821,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 932
+        },
+        {
+          "tag": "03",
+          "vocalDb": -24.954,
+          "inputSnrDb": -8.42,
+          "sdrVocals": 4.763,
+          "sdrAcc": 13.183,
+          "vocalInAccDb": -7.647,
+          "vocalInAccFloorDb": -10.318,
+          "accInVocalsDb": -21.241,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 917
+        },
+        {
+          "tag": "04",
+          "vocalDb": -23.424,
+          "inputSnrDb": -6.043,
+          "sdrVocals": 3.48,
+          "sdrAcc": 9.524,
+          "vocalInAccDb": -4.636,
+          "vocalInAccFloorDb": -15.174,
+          "accInVocalsDb": -25.113,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 940
+        },
+        {
+          "tag": "05",
+          "vocalDb": -23.201,
+          "inputSnrDb": -3.391,
+          "sdrVocals": 9.497,
+          "sdrAcc": 12.889,
+          "vocalInAccDb": -14.188,
+          "vocalInAccFloorDb": -21.866,
+          "accInVocalsDb": -24.036,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 926
+        },
+        {
+          "tag": "06",
+          "vocalDb": -25.846,
+          "inputSnrDb": -6.796,
+          "sdrVocals": 3.934,
+          "sdrAcc": 10.73,
+          "vocalInAccDb": -5.099,
+          "vocalInAccFloorDb": -12.596,
+          "accInVocalsDb": -28.33,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 933
+        },
+        {
+          "tag": "07",
+          "vocalDb": -23.837,
+          "inputSnrDb": -5.579,
+          "sdrVocals": 6.165,
+          "sdrAcc": 11.744,
+          "vocalInAccDb": -9.126,
+          "vocalInAccFloorDb": -16.167,
+          "accInVocalsDb": -25.119,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 921
+        },
+        {
+          "tag": "08",
+          "vocalDb": -24.667,
+          "inputSnrDb": -8.371,
+          "sdrVocals": 2.133,
+          "sdrAcc": 10.505,
+          "vocalInAccDb": -4.116,
+          "vocalInAccFloorDb": -19.69,
+          "accInVocalsDb": -24.646,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 934
+        },
+        {
+          "tag": "09",
+          "vocalDb": -19.286,
+          "inputSnrDb": 0.016,
+          "sdrVocals": 6.078,
+          "sdrAcc": 6.062,
+          "vocalInAccDb": -9.525,
+          "vocalInAccFloorDb": -19.864,
+          "accInVocalsDb": -14.65,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 924
+        },
+        {
+          "tag": "10",
+          "vocalDb": -25.889,
+          "inputSnrDb": -4.996,
+          "sdrVocals": 13.474,
+          "sdrAcc": 18.47,
+          "vocalInAccDb": -22.913,
+          "vocalInAccFloorDb": -20.953,
+          "accInVocalsDb": -24.115,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 924
+        },
+        {
+          "tag": "11",
+          "vocalDb": -21.603,
+          "inputSnrDb": -1.893,
+          "sdrVocals": 6.631,
+          "sdrAcc": 8.523,
+          "vocalInAccDb": -11.149,
+          "vocalInAccFloorDb": -22.008,
+          "accInVocalsDb": -16.389,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 919
+        },
+        {
+          "tag": "12",
+          "vocalDb": -19.395,
+          "inputSnrDb": -1.269,
+          "sdrVocals": 9.063,
+          "sdrAcc": 10.332,
+          "vocalInAccDb": -14.337,
+          "vocalInAccFloorDb": -17.078,
+          "accInVocalsDb": -15.798,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 929
+        },
+        {
+          "tag": "13",
+          "vocalDb": -21.401,
+          "inputSnrDb": -3.25,
+          "sdrVocals": 8.286,
+          "sdrAcc": 11.536,
+          "vocalInAccDb": -13.452,
+          "vocalInAccFloorDb": -18.257,
+          "accInVocalsDb": -23.697,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 934
+        },
+        {
+          "tag": "14",
+          "vocalDb": -22.748,
+          "inputSnrDb": -3.388,
+          "sdrVocals": 5.1,
+          "sdrAcc": 8.488,
+          "vocalInAccDb": -8.915,
+          "vocalInAccFloorDb": -14.641,
+          "accInVocalsDb": -17.203,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 934
+        },
+        {
+          "tag": "15",
+          "vocalDb": -22.618,
+          "inputSnrDb": -4.536,
+          "sdrVocals": 4.915,
+          "sdrAcc": 9.451,
+          "vocalInAccDb": -9.882,
+          "vocalInAccFloorDb": -19.362,
+          "accInVocalsDb": -18.826,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 924
+        },
+        {
+          "tag": "16",
+          "vocalDb": -24.603,
+          "inputSnrDb": -6.654,
+          "sdrVocals": 6.205,
+          "sdrAcc": 12.859,
+          "vocalInAccDb": -11.503,
+          "vocalInAccFloorDb": -21.082,
+          "accInVocalsDb": -24.736,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 926
+        },
+        {
+          "tag": "17",
+          "vocalDb": -19.984,
+          "inputSnrDb": -2.397,
+          "sdrVocals": 5.888,
+          "sdrAcc": 8.285,
+          "vocalInAccDb": -8.766,
+          "vocalInAccFloorDb": -21.017,
+          "accInVocalsDb": -21.327,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 926
+        },
+        {
+          "tag": "18",
+          "vocalDb": -24.36,
+          "inputSnrDb": -6.619,
+          "sdrVocals": 9.147,
+          "sdrAcc": 15.766,
+          "vocalInAccDb": -14.388,
+          "vocalInAccFloorDb": -20.378,
+          "accInVocalsDb": -28.204,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 932
+        },
+        {
+          "tag": "19",
+          "vocalDb": -29.919,
+          "inputSnrDb": -4.936,
+          "sdrVocals": 5.595,
+          "sdrAcc": 10.531,
+          "vocalInAccDb": -7.001,
+          "vocalInAccFloorDb": -16.366,
+          "accInVocalsDb": -27.788,
+          "lengthOk": true,
+          "sumErr": 1.4901161193847656e-8,
+          "ms": 930
+        },
+        {
+          "tag": "20",
+          "vocalDb": -24.39,
+          "inputSnrDb": -6.011,
+          "sdrVocals": 5.726,
+          "sdrAcc": 11.737,
+          "vocalInAccDb": -9.255,
+          "vocalInAccFloorDb": -16.111,
+          "accInVocalsDb": -21.004,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 929
+        },
+        {
+          "tag": "21",
+          "vocalDb": -22.07,
+          "inputSnrDb": -0.961,
+          "sdrVocals": 11.378,
+          "sdrAcc": 12.339,
+          "vocalInAccDb": -15.664,
+          "vocalInAccFloorDb": -23.638,
+          "accInVocalsDb": -27.692,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 934
+        },
+        {
+          "tag": "22",
+          "vocalDb": -22.504,
+          "inputSnrDb": -2.695,
+          "sdrVocals": 6.941,
+          "sdrAcc": 9.636,
+          "vocalInAccDb": -11.154,
+          "vocalInAccFloorDb": -19.825,
+          "accInVocalsDb": -18.838,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 924
+        },
+        {
+          "tag": "23",
+          "vocalDb": -20.632,
+          "inputSnrDb": -3.041,
+          "sdrVocals": 10.569,
+          "sdrAcc": 13.61,
+          "vocalInAccDb": -14.391,
+          "vocalInAccFloorDb": -23.036,
+          "accInVocalsDb": -23.516,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 940
+        },
+        {
+          "tag": "24",
+          "vocalDb": -28.116,
+          "inputSnrDb": -11.31,
+          "sdrVocals": -1.184,
+          "sdrAcc": 10.126,
+          "vocalInAccDb": -1.874,
+          "vocalInAccFloorDb": -6.853,
+          "accInVocalsDb": -15.034,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 928
+        },
+        {
+          "tag": "25",
+          "vocalDb": -22.524,
+          "inputSnrDb": -3.466,
+          "sdrVocals": 12.083,
+          "sdrAcc": 15.549,
+          "vocalInAccDb": -17.26,
+          "vocalInAccFloorDb": -21.233,
+          "accInVocalsDb": -24.098,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 938
+        },
+        {
+          "tag": "26",
+          "vocalDb": -19.307,
+          "inputSnrDb": -0.234,
+          "sdrVocals": 7.055,
+          "sdrAcc": 7.289,
+          "vocalInAccDb": -12.389,
+          "vocalInAccFloorDb": -22.856,
+          "accInVocalsDb": -16.794,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 929
+        },
+        {
+          "tag": "27",
+          "vocalDb": -36.316,
+          "inputSnrDb": -22.028,
+          "sdrVocals": -0.116,
+          "sdrAcc": 21.912,
+          "vocalInAccDb": 0.443,
+          "vocalInAccFloorDb": -10.491,
+          "accInVocalsDb": -36.314,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 966
+        },
+        {
+          "tag": "28",
+          "vocalDb": -39.117,
+          "inputSnrDb": -23.906,
+          "sdrVocals": -3.998,
+          "sdrAcc": 19.908,
+          "vocalInAccDb": 1.48,
+          "vocalInAccFloorDb": 0.471,
+          "accInVocalsDb": -27.227,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 926
+        },
+        {
+          "tag": "29",
+          "vocalDb": -25.571,
+          "inputSnrDb": -6.647,
+          "sdrVocals": 10.004,
+          "sdrAcc": 16.65,
+          "vocalInAccDb": -11.114,
+          "vocalInAccFloorDb": -12.443,
+          "accInVocalsDb": -29.199,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 933
+        },
+        {
+          "tag": "30",
+          "vocalDb": -21.278,
+          "inputSnrDb": -5.334,
+          "sdrVocals": 4.434,
+          "sdrAcc": 9.767,
+          "vocalInAccDb": -7.494,
+          "vocalInAccFloorDb": -18.814,
+          "accInVocalsDb": -22.465,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 926
+        },
+        {
+          "tag": "31",
+          "vocalDb": -19.33,
+          "inputSnrDb": -1.86,
+          "sdrVocals": 10.835,
+          "sdrAcc": 12.695,
+          "vocalInAccDb": -15.362,
+          "vocalInAccFloorDb": -22.602,
+          "accInVocalsDb": -23.809,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 930
+        },
+        {
+          "tag": "32",
+          "vocalDb": -21.553,
+          "inputSnrDb": -2.528,
+          "sdrVocals": 6.926,
+          "sdrAcc": 9.454,
+          "vocalInAccDb": -10.295,
+          "vocalInAccFloorDb": -14.805,
+          "accInVocalsDb": -16.98,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 923
+        },
+        {
+          "tag": "33",
+          "vocalDb": -23.302,
+          "inputSnrDb": -6.656,
+          "sdrVocals": 7.828,
+          "sdrAcc": 14.485,
+          "vocalInAccDb": -10.963,
+          "vocalInAccFloorDb": -17.352,
+          "accInVocalsDb": -27.023,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 931
+        },
+        {
+          "tag": "34",
+          "vocalDb": -23.8,
+          "inputSnrDb": -2.423,
+          "sdrVocals": 10.1,
+          "sdrAcc": 12.523,
+          "vocalInAccDb": -16.161,
+          "vocalInAccFloorDb": -22.541,
+          "accInVocalsDb": -21.187,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 921
+        },
+        {
+          "tag": "35",
+          "vocalDb": -19.459,
+          "inputSnrDb": -3.361,
+          "sdrVocals": 9.298,
+          "sdrAcc": 12.659,
+          "vocalInAccDb": -14.689,
+          "vocalInAccFloorDb": -22.48,
+          "accInVocalsDb": -26.58,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 930
+        },
+        {
+          "tag": "36",
+          "vocalDb": -20.246,
+          "inputSnrDb": -5.289,
+          "sdrVocals": 0.252,
+          "sdrAcc": 5.541,
+          "vocalInAccDb": -0.004,
+          "vocalInAccFloorDb": -15.621,
+          "accInVocalsDb": -43.244,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 927
+        },
+        {
+          "tag": "37",
+          "vocalDb": -25.621,
+          "inputSnrDb": -9.662,
+          "sdrVocals": 4.153,
+          "sdrAcc": 13.816,
+          "vocalInAccDb": -7.442,
+          "vocalInAccFloorDb": -14.595,
+          "accInVocalsDb": -29.922,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 934
+        },
+        {
+          "tag": "38",
+          "vocalDb": -20.3,
+          "inputSnrDb": -5.018,
+          "sdrVocals": 4.319,
+          "sdrAcc": 9.337,
+          "vocalInAccDb": -8.116,
+          "vocalInAccFloorDb": -13.369,
+          "accInVocalsDb": -16.827,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 925
+        },
+        {
+          "tag": "39",
+          "vocalDb": -21.999,
+          "inputSnrDb": -4.649,
+          "sdrVocals": 5.236,
+          "sdrAcc": 9.886,
+          "vocalInAccDb": -7.898,
+          "vocalInAccFloorDb": -23.322,
+          "accInVocalsDb": -29.817,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 928
+        },
+        {
+          "tag": "40",
+          "vocalDb": -20.022,
+          "inputSnrDb": -3.027,
+          "sdrVocals": 5.366,
+          "sdrAcc": 8.394,
+          "vocalInAccDb": -8.871,
+          "vocalInAccFloorDb": -20.682,
+          "accInVocalsDb": -21.121,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 927
+        },
+        {
+          "tag": "41",
+          "vocalDb": -21.098,
+          "inputSnrDb": -4.457,
+          "sdrVocals": 3.818,
+          "sdrAcc": 8.276,
+          "vocalInAccDb": -7.137,
+          "vocalInAccFloorDb": -17.44,
+          "accInVocalsDb": -19.419,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 931
+        },
+        {
+          "tag": "42",
+          "vocalDb": -23.862,
+          "inputSnrDb": -3.768,
+          "sdrVocals": 7.778,
+          "sdrAcc": 11.546,
+          "vocalInAccDb": -13.061,
+          "vocalInAccFloorDb": -18.207,
+          "accInVocalsDb": -21.008,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 940
+        },
+        {
+          "tag": "43",
+          "vocalDb": -23.646,
+          "inputSnrDb": -7.075,
+          "sdrVocals": 7.62,
+          "sdrAcc": 14.695,
+          "vocalInAccDb": -13.297,
+          "vocalInAccFloorDb": -16.838,
+          "accInVocalsDb": -26.376,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 927
+        },
+        {
+          "tag": "44",
+          "vocalDb": -24.759,
+          "inputSnrDb": -3.965,
+          "sdrVocals": 9.285,
+          "sdrAcc": 13.249,
+          "vocalInAccDb": -14.433,
+          "vocalInAccFloorDb": -17.868,
+          "accInVocalsDb": -16.276,
+          "lengthOk": true,
+          "sumErr": 1.4901161193847656e-8,
+          "ms": 946
+        },
+        {
+          "tag": "45",
+          "vocalDb": -26.91,
+          "inputSnrDb": -8.857,
+          "sdrVocals": 3.138,
+          "sdrAcc": 11.995,
+          "vocalInAccDb": -4.479,
+          "vocalInAccFloorDb": -16.056,
+          "accInVocalsDb": -30.221,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 919
+        },
+        {
+          "tag": "46",
+          "vocalDb": -26.282,
+          "inputSnrDb": -8.906,
+          "sdrVocals": 6.567,
+          "sdrAcc": 15.473,
+          "vocalInAccDb": -8.238,
+          "vocalInAccFloorDb": -9.956,
+          "accInVocalsDb": -23.603,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 932
+        },
+        {
+          "tag": "47",
+          "vocalDb": -20.002,
+          "inputSnrDb": 0.429,
+          "sdrVocals": 9.822,
+          "sdrAcc": 9.393,
+          "vocalInAccDb": -17.753,
+          "vocalInAccFloorDb": -28.168,
+          "accInVocalsDb": -19.373,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 925
+        },
+        {
+          "tag": "48",
+          "vocalDb": -27.054,
+          "inputSnrDb": -7.505,
+          "sdrVocals": 5.306,
+          "sdrAcc": 12.811,
+          "vocalInAccDb": -8.583,
+          "vocalInAccFloorDb": -20.075,
+          "accInVocalsDb": -25.912,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 924
+        },
+        {
+          "tag": "49",
+          "vocalDb": -20.39,
+          "inputSnrDb": -2.251,
+          "sdrVocals": 7.11,
+          "sdrAcc": 9.361,
+          "vocalInAccDb": -11.055,
+          "vocalInAccFloorDb": -19.485,
+          "accInVocalsDb": -21.03,
+          "lengthOk": true,
+          "sumErr": 2.9802322387695312e-8,
+          "ms": 930
+        }
+      ]
+    },
+    "speed180": {
+      "seconds": 180,
+      "sampleRate": 44100,
+      "ms": 12228,
+      "rtf": 0.0679,
+      "footprintBeforeMB": 85,
+      "footprintPeakBeforeMB": 290,
+      "footprintAfterMB": 305,
+      "footprintPeakMB": 580,
+      "rendererRssBeforeMB": 160,
+      "rendererRssPeakMB": 978,
+      "rendererRssPeakDeltaMB": 818,
+      "inputAndOutputArraysMB": 182,
+      "jsHeapBeforeMB": 65,
+      "jsHeapPeakMB": 65,
+      "rafFrames": 1589,
+      "rafMaxGapMs": 9.7,
+      "rafFramesOver50ms": 0,
+      "maxProgressGapMs": 363,
+      "progressMonotonic": true,
+      "stages": [
+        "正在载入模型",
+        "正在分离人声",
+        "正在合成音轨"
+      ],
+      "lengthOk": true,
+      "maxSumErr": 2.9802322387695312e-8,
+      "memSeriesMsMB": [
+        [
+          0,
+          160
+        ],
+        [
+          362,
+          713
+        ],
+        [
+          728,
+          758
+        ],
+        [
+          1091,
+          770
+        ],
+        [
+          1456,
+          791
+        ],
+        [
+          1818,
+          796
+        ],
+        [
+          2182,
+          785
+        ],
+        [
+          2545,
+          789
+        ],
+        [
+          2908,
+          806
+        ],
+        [
+          3273,
+          828
+        ],
+        [
+          3638,
+          832
+        ],
+        [
+          4001,
+          849
+        ],
+        [
+          4366,
+          853
+        ],
+        [
+          4731,
+          870
+        ],
+        [
+          5095,
+          831
+        ],
+        [
+          5458,
+          835
+        ],
+        [
+          5822,
+          852
+        ],
+        [
+          6187,
+          856
+        ],
+        [
+          6549,
+          877
+        ],
+        [
+          6911,
+          894
+        ],
+        [
+          7274,
+          898
+        ],
+        [
+          7638,
+          915
+        ],
+        [
+          8001,
+          923
+        ],
+        [
+          8365,
+          900
+        ],
+        [
+          8728,
+          885
+        ],
+        [
+          9091,
+          889
+        ],
+        [
+          9456,
+          906
+        ],
+        [
+          9820,
+          914
+        ],
+        [
+          10184,
+          931
+        ],
+        [
+          10548,
+          949
+        ],
+        [
+          10913,
+          953
+        ],
+        [
+          11277,
+          970
+        ],
+        [
+          11641,
+          930
+        ],
+        [
+          12006,
+          934
+        ]
+      ]
+    },
+    "speed180_48k": {
+      "seconds": 180,
+      "sampleRate": 48000,
+      "ms": 14924,
+      "rtf": 0.0829,
+      "footprintBeforeMB": 90,
+      "footprintPeakBeforeMB": 293,
+      "footprintAfterMB": 287,
+      "footprintPeakMB": 561,
+      "rendererRssBeforeMB": 166,
+      "rendererRssPeakMB": 964,
+      "rendererRssPeakDeltaMB": 799,
+      "inputAndOutputArraysMB": 198,
+      "jsHeapBeforeMB": 69,
+      "jsHeapPeakMB": 69,
+      "rafFrames": 1939,
+      "rafMaxGapMs": 9.6,
+      "rafFramesOver50ms": 0,
+      "maxProgressGapMs": 485,
+      "progressMonotonic": true,
+      "stages": [
+        "正在载入模型",
+        "正在分离人声",
+        "正在合成音轨"
+      ],
+      "lengthOk": true,
+      "maxSumErr": 2.9802322387695312e-8,
+      "memSeriesMsMB": [
+        [
+          0,
+          166
+        ],
+        [
+          470,
+          702
+        ],
+        [
+          938,
+          769
+        ],
+        [
+          1407,
+          786
+        ],
+        [
+          1877,
+          784
+        ],
+        [
+          2347,
+          788
+        ],
+        [
+          2816,
+          809
+        ],
+        [
+          3281,
+          804
+        ],
+        [
+          3749,
+          808
+        ],
+        [
+          4214,
+          829
+        ],
+        [
+          4683,
+          816
+        ],
+        [
+          5153,
+          820
+        ],
+        [
+          5622,
+          841
+        ],
+        [
+          6088,
+          854
+        ],
+        [
+          6555,
+          813
+        ],
+        [
+          7024,
+          834
+        ],
+        [
+          7490,
+          838
+        ],
+        [
+          7956,
+          859
+        ],
+        [
+          8420,
+          885
+        ],
+        [
+          8889,
+          889
+        ],
+        [
+          9358,
+          910
+        ],
+        [
+          9826,
+          858
+        ],
+        [
+          10296,
+          862
+        ],
+        [
+          10765,
+          883
+        ],
+        [
+          11234,
+          897
+        ],
+        [
+          11702,
+          913
+        ],
+        [
+          12171,
+          934
+        ],
+        [
+          12640,
+          942
+        ],
+        [
+          13108,
+          896
+        ],
+        [
+          13577,
+          917
+        ],
+        [
+          14040,
+          921
+        ],
+        [
+          14508,
+          942
+        ]
+      ]
+    },
+    "mem240": {
+      "seconds": 240,
+      "sampleRate": 44100,
+      "ms": 16451,
+      "rtf": 0.0685,
+      "footprintBeforeMB": 105,
+      "footprintPeakBeforeMB": 339,
+      "footprintAfterMB": 322,
+      "footprintPeakMB": 588,
+      "rendererRssBeforeMB": 181,
+      "rendererRssPeakMB": 992,
+      "rendererRssPeakDeltaMB": 811,
+      "inputAndOutputArraysMB": 242,
+      "jsHeapBeforeMB": 82,
+      "jsHeapPeakMB": 82,
+      "rafFrames": 2137,
+      "rafMaxGapMs": 9.6,
+      "rafFramesOver50ms": 0,
+      "maxProgressGapMs": 364,
+      "progressMonotonic": true,
+      "stages": [
+        "正在载入模型",
+        "正在分离人声",
+        "正在合成音轨"
+      ],
+      "lengthOk": true,
+      "maxSumErr": 2.9802322387695312e-8,
+      "memSeriesMsMB": [
+        [
+          0,
+          181
+        ],
+        [
+          520,
+          774
+        ],
+        [
+          1041,
+          791
+        ],
+        [
+          1562,
+          813
+        ],
+        [
+          2082,
+          821
+        ],
+        [
+          2604,
+          810
+        ],
+        [
+          3124,
+          832
+        ],
+        [
+          3646,
+          853
+        ],
+        [
+          4168,
+          870
+        ],
+        [
+          4688,
+          891
+        ],
+        [
+          5210,
+          852
+        ],
+        [
+          5729,
+          873
+        ],
+        [
+          6250,
+          881
+        ],
+        [
+          6771,
+          898
+        ],
+        [
+          7293,
+          919
+        ],
+        [
+          7811,
+          940
+        ],
+        [
+          8333,
+          957
+        ],
+        [
+          8852,
+          906
+        ],
+        [
+          9374,
+          863
+        ],
+        [
+          9894,
+          884
+        ],
+        [
+          10415,
+          888
+        ],
+        [
+          10936,
+          909
+        ],
+        [
+          11457,
+          931
+        ],
+        [
+          11977,
+          890
+        ],
+        [
+          12497,
+          907
+        ],
+        [
+          13016,
+          929
+        ],
+        [
+          13536,
+          950
+        ],
+        [
+          14058,
+          971
+        ],
+        [
+          14576,
+          975
+        ],
+        [
+          15096,
+          956
+        ],
+        [
+          15613,
+          945
+        ],
+        [
+          16134,
+          961
+        ]
+      ]
+    },
+    "mem300_48k": {
+      "seconds": 300,
+      "sampleRate": 48000,
+      "ms": 25372,
+      "rtf": 0.0846,
+      "footprintBeforeMB": 134,
+      "footprintPeakBeforeMB": 431,
+      "footprintAfterMB": 432,
+      "footprintPeakMB": 707,
+      "rendererRssBeforeMB": 209,
+      "rendererRssPeakMB": 1101,
+      "rendererRssPeakDeltaMB": 893,
+      "inputAndOutputArraysMB": 330,
+      "jsHeapBeforeMB": 117,
+      "jsHeapPeakMB": 117,
+      "rafFrames": 3297,
+      "rafMaxGapMs": 9.7,
+      "rafFramesOver50ms": 0,
+      "maxProgressGapMs": 490,
+      "progressMonotonic": true,
+      "stages": [
+        "正在载入模型",
+        "正在分离人声",
+        "正在合成音轨"
+      ],
+      "lengthOk": true,
+      "maxSumErr": 2.9802322387695312e-8,
+      "memSeriesMsMB": [
+        [
+          52,
+          422
+        ],
+        [
+          885,
+          789
+        ],
+        [
+          1717,
+          835
+        ],
+        [
+          2549,
+          852
+        ],
+        [
+          3383,
+          851
+        ],
+        [
+          4216,
+          876
+        ],
+        [
+          5046,
+          901
+        ],
+        [
+          5879,
+          931
+        ],
+        [
+          6712,
+          894
+        ],
+        [
+          7546,
+          920
+        ],
+        [
+          8374,
+          955
+        ],
+        [
+          9205,
+          992
+        ],
+        [
+          10038,
+          940
+        ],
+        [
+          10869,
+          965
+        ],
+        [
+          11701,
+          990
+        ],
+        [
+          12531,
+          948
+        ],
+        [
+          13363,
+          907
+        ],
+        [
+          14196,
+          933
+        ],
+        [
+          15026,
+          968
+        ],
+        [
+          15858,
+          1005
+        ],
+        [
+          16688,
+          957
+        ],
+        [
+          17519,
+          982
+        ],
+        [
+          18352,
+          1008
+        ],
+        [
+          19184,
+          1037
+        ],
+        [
+          20018,
+          1000
+        ],
+        [
+          20851,
+          1025
+        ],
+        [
+          21682,
+          1059
+        ],
+        [
+          22517,
+          1097
+        ],
+        [
+          23348,
+          1045
+        ],
+        [
+          24180,
+          1070
+        ],
+        [
+          25012,
+          1093
+        ]
+      ]
+    },
+    "cancel": {
+      "abortedAtFraction": 0.505,
+      "abortedAfterMs": 6265,
+      "errorName": "AbortError",
+      "promiseRejectedAfterAbortMs": 0.1,
+      "rendererCpuBeforeAbortPct": 10,
+      "rendererCpuSamplesAfterAbort": [
+        [
+          11.10009765625,
+          10
+        ],
+        [
+          63.10009765625,
+          6
+        ],
+        [
+          115.10009765625,
+          0
+        ],
+        [
+          168.10009765625,
+          0
+        ],
+        [
+          220.10009765625,
+          0
+        ],
+        [
+          273.10009765625,
+          0
+        ],
+        [
+          324.10009765625,
+          0
+        ],
+        [
+          376.10009765625,
+          1
+        ],
+        [
+          428.10009765625,
+          0
+        ],
+        [
+          478.10009765625,
+          0
+        ],
+        [
+          531.10009765625,
+          0
+        ],
+        [
+          583.10009765625,
+          0
+        ]
+      ],
+      "cpuBelow30PctAfterMs": 11.10009765625,
+      "rssBeforeMB": 160,
+      "rssPeakMB": 878,
+      "rssTwoSecondsAfterAbortMB": 565,
+      "alreadyAbortedSignal": "AbortError"
+    }
+  }
+}

@@ -1,0 +1,774 @@
+{
+  "electron": "45.8.1",
+  "chrome": "156.0.8078.157",
+  "arch": "arm64",
+  "test": "shapes,boundary,diff,diffscan",
+  "results": {
+    "shapes": {
+      "stereo-0.5s-44k": {
+        "outChannels": [
+          2,
+          2
+        ],
+        "lengthOk": true,
+        "sampleRate": 44100,
+        "maxSumErr": 1.4901161193847656e-8,
+        "finite": true
+      },
+      "mono-3s-22k": {
+        "outChannels": [
+          2,
+          2
+        ],
+        "lengthOk": true,
+        "sampleRate": 22050,
+        "maxSumErr": 1.4901161193847656e-8,
+        "finite": true
+      },
+      "stereo-3s-48k": {
+        "outChannels": [
+          2,
+          2
+        ],
+        "lengthOk": true,
+        "sampleRate": 48000,
+        "maxSumErr": 1.4901161193847656e-8,
+        "finite": true
+      },
+      "mono-1sample-44k": {
+        "outChannels": [
+          2,
+          2
+        ],
+        "lengthOk": true,
+        "sampleRate": 44100,
+        "maxSumErr": 2.3283064365386963e-10,
+        "finite": true
+      }
+    },
+    "boundary": {
+      "shiftSamples": 7497,
+      "segmentOverlapCentersSec": [
+        10.3,
+        19.2,
+        28.2,
+        37.1
+      ],
+      "diffDbNearBoundaries": {
+        "median": -19.156,
+        "max": 1.939,
+        "windows": 120
+      },
+      "diffDbElsewhere": {
+        "median": -20.297,
+        "max": 1.178,
+        "windows": 288
+      },
+      "vocalsMaxSecondDifference": 0.40430032555013895,
+      "vocalsMaxSecondDifferenceAtSec": 13.6,
+      "thatPointDistanceToNearestOverlapCenterSec": 3.3
+    },
+    "diff": {
+      "demoNote": "reference for the demo variants = vocals from the same-render pair (lag 0, least-squares gain)",
+      "demo-same-render": {
+        "lagSamples": 0,
+        "gains": [
+          0.8557,
+          0.8595
+        ],
+        "quality": 0.99966,
+        "usable": true,
+        "ms": 153,
+        "lengthOk": true
+      },
+      "demo-acc-delay1234-x0.8-mp3-192k": {
+        "lagSamples": 1234,
+        "gains": [
+          1.1001,
+          1.1042
+        ],
+        "quality": 0.99964,
+        "usable": true,
+        "ms": 173,
+        "lengthOk": true,
+        "vocalSdr": 11.481
+      },
+      "demo-acc-delay1234-x0.8-wav": {
+        "lagSamples": 1234,
+        "gains": [
+          1.0696,
+          1.0744
+        ],
+        "quality": 0.99966,
+        "usable": true,
+        "ms": 175,
+        "lengthOk": true,
+        "vocalSdr": 72.153
+      },
+      "demo-acc-early1234-wav": {
+        "lagSamples": -1234,
+        "gains": [
+          0.8557,
+          0.8596
+        ],
+        "quality": 0.99966,
+        "usable": true,
+        "ms": 175,
+        "lengthOk": true,
+        "vocalSdr": 17.568
+      },
+      "mismatch-demo-vs-other-song": {
+        "lagSamples": -88176,
+        "gains": [
+          0.1494,
+          0.1622
+        ],
+        "quality": 0,
+        "usable": false,
+        "ms": 161,
+        "lengthOk": true
+      },
+      "musdb-real-vocal-acc-delay777-x1.3-mp3-128k": {
+        "lagSamples": 777,
+        "gains": [
+          0.7992,
+          0.8026
+        ],
+        "quality": 0.99919,
+        "usable": true,
+        "ms": 139,
+        "lengthOk": true,
+        "vocalSdr": 17.362
+      },
+      "mismatch-musdb-wrong-acc": {
+        "lagSamples": 87008,
+        "gains": [
+          -0.0138,
+          -0.0209
+        ],
+        "quality": 0,
+        "usable": false,
+        "ms": 135,
+        "lengthOk": true,
+        "vocalSdr": -1.618
+      },
+      "musdb-acc-speed-drift-200ppm": {
+        "lagSamples": -120,
+        "gains": [
+          0.2018,
+          0.1697
+        ],
+        "quality": 0,
+        "usable": false,
+        "ms": 137,
+        "lengthOk": true,
+        "vocalSdr": -1.46
+      },
+      "musdb-real-vocal-model-separate-for-comparison": {
+        "vocalSdr": 7.528
+      }
+    },
+    "diffscan": {
+      "pairs": 48,
+      "matched": {
+        "minQuality": 0.9904369261489273,
+        "medianQuality": 0.9994736783484469,
+        "lagsCorrect": 48,
+        "usable": 48,
+        "medianVocalSdr": 16.627,
+        "minVocalSdr": 9.88
+      },
+      "matchedVocalsPlus9_5dB": {
+        "minQuality": 0.9459545457727437,
+        "usable": 48
+      },
+      "mismatched": {
+        "maxQuality": 0,
+        "usable": 0
+      },
+      "rows": [
+        {
+          "tag": "00",
+          "inputSnrDb": -3.737,
+          "quality": 0.9991119936088059,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 12.986,
+          "loudVocalsQuality": 0.9988093210838641,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "01",
+          "inputSnrDb": -1.116,
+          "quality": 0.9988882011204807,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 15,
+          "loudVocalsQuality": 0.9985491682132128,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "02",
+          "inputSnrDb": -2.148,
+          "quality": 0.9984409428419937,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 15.707,
+          "loudVocalsQuality": 0.997046991150291,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "03",
+          "inputSnrDb": -8.42,
+          "quality": 0.9997508766583753,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 17.037,
+          "loudVocalsQuality": 0.999018622781056,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "04",
+          "inputSnrDb": -6.044,
+          "quality": 0.9994994297778828,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 14.949,
+          "loudVocalsQuality": 0.9993200376640287,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "05",
+          "inputSnrDb": -3.392,
+          "quality": 0.9994976266511577,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 14.432,
+          "loudVocalsQuality": 0.9994220997145462,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "06",
+          "inputSnrDb": -6.796,
+          "quality": 0.998592823258923,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 14.955,
+          "loudVocalsQuality": 0.9954697903582184,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "07",
+          "inputSnrDb": -5.579,
+          "quality": 0.999863104557287,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 19.828,
+          "loudVocalsQuality": 0.9997699261280354,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "08",
+          "inputSnrDb": -8.371,
+          "quality": 0.9989627892245176,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 10.533,
+          "loudVocalsQuality": 0.998840511811567,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "09",
+          "inputSnrDb": 0.016,
+          "quality": 0.997869917323456,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 19.339,
+          "loudVocalsQuality": 0.9948496259385337,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "10",
+          "inputSnrDb": -4.996,
+          "quality": 0.9999228238776243,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 26.973,
+          "loudVocalsQuality": 0.9997084874876265,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "11",
+          "inputSnrDb": -1.893,
+          "quality": 0.9994368759559747,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 15.718,
+          "loudVocalsQuality": 0.9992687184329955,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "12",
+          "inputSnrDb": -1.269,
+          "quality": 0.9993913439819837,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 19.289,
+          "loudVocalsQuality": 0.9989103715598806,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "13",
+          "inputSnrDb": -3.25,
+          "quality": 0.9990729364057881,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 14.691,
+          "loudVocalsQuality": 0.99855032643358,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "14",
+          "inputSnrDb": -3.388,
+          "quality": 0.9983284278209811,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 11.942,
+          "loudVocalsQuality": 0.9953241263021267,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "15",
+          "inputSnrDb": -4.537,
+          "quality": 0.9904369261489273,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 12.978,
+          "loudVocalsQuality": 0.9459545457727437,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "16",
+          "inputSnrDb": -6.654,
+          "quality": 0.9997333687858729,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 16.627,
+          "loudVocalsQuality": 0.9990263344679349,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "17",
+          "inputSnrDb": -2.397,
+          "quality": 0.9991444155134803,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 17.085,
+          "loudVocalsQuality": 0.9990102782674843,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "18",
+          "inputSnrDb": -6.619,
+          "quality": 0.9996596625691523,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 16.647,
+          "loudVocalsQuality": 0.9995331065466355,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "19",
+          "inputSnrDb": -4.936,
+          "quality": 0.9989535533130819,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 14.954,
+          "loudVocalsQuality": 0.9950405504928778,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "20",
+          "inputSnrDb": -6.011,
+          "quality": 0.9988211870154132,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 13.385,
+          "loudVocalsQuality": 0.9983860402423036,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "21",
+          "inputSnrDb": -0.961,
+          "quality": 0.9997604941967694,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 22.688,
+          "loudVocalsQuality": 0.9996320583180076,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "22",
+          "inputSnrDb": -2.695,
+          "quality": 0.9993006898462454,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 15.514,
+          "loudVocalsQuality": 0.9987191695514933,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "23",
+          "inputSnrDb": -3.041,
+          "quality": 0.9996577850337421,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 19.453,
+          "loudVocalsQuality": 0.9995443167133499,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "24",
+          "inputSnrDb": -11.31,
+          "quality": 0.9996773983314916,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 12.785,
+          "loudVocalsQuality": 0.9995818228466278,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "25",
+          "inputSnrDb": -3.466,
+          "quality": 0.9995704007370739,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 20.859,
+          "loudVocalsQuality": 0.9993799339716886,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "26",
+          "inputSnrDb": -0.234,
+          "quality": 0.9994736783484469,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 23.452,
+          "loudVocalsQuality": 0.9992756492838445,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "29",
+          "inputSnrDb": -6.647,
+          "quality": 0.9995479009242726,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 17.682,
+          "loudVocalsQuality": 0.9988921195710175,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "30",
+          "inputSnrDb": -5.334,
+          "quality": 0.999613829550762,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 17.081,
+          "loudVocalsQuality": 0.9994252398766497,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "31",
+          "inputSnrDb": -1.86,
+          "quality": 0.9997637164818678,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 26.827,
+          "loudVocalsQuality": 0.9996194277251894,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "32",
+          "inputSnrDb": -2.528,
+          "quality": 0.9995693384685929,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 20.015,
+          "loudVocalsQuality": 0.998180176834598,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "33",
+          "inputSnrDb": -6.656,
+          "quality": 0.9996553790680696,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 11.581,
+          "loudVocalsQuality": 0.9995354075649038,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "34",
+          "inputSnrDb": -2.423,
+          "quality": 0.9995035298090776,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 17.562,
+          "loudVocalsQuality": 0.9989381895198753,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "35",
+          "inputSnrDb": -3.361,
+          "quality": 0.9993067235656553,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 15.922,
+          "loudVocalsQuality": 0.9992683817063658,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "36",
+          "inputSnrDb": -5.29,
+          "quality": 0.9973810302962408,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 9.88,
+          "loudVocalsQuality": 0.9827963789965221,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "37",
+          "inputSnrDb": -9.662,
+          "quality": 0.9995729726156254,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 16.547,
+          "loudVocalsQuality": 0.9994211176036372,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "38",
+          "inputSnrDb": -5.018,
+          "quality": 0.9996406343367438,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 22.39,
+          "loudVocalsQuality": 0.9992972958995476,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "39",
+          "inputSnrDb": -4.649,
+          "quality": 0.9990959522025884,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 17.07,
+          "loudVocalsQuality": 0.9958882521164013,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "40",
+          "inputSnrDb": -3.027,
+          "quality": 0.9974487922215421,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 11.013,
+          "loudVocalsQuality": 0.9955029723527531,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "41",
+          "inputSnrDb": -4.457,
+          "quality": 0.9995646353338177,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 16.589,
+          "loudVocalsQuality": 0.9992020430929797,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "42",
+          "inputSnrDb": -3.768,
+          "quality": 0.9998210523627871,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 22.389,
+          "loudVocalsQuality": 0.9996475477335922,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "43",
+          "inputSnrDb": -7.075,
+          "quality": 0.9996673475141055,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 15.562,
+          "loudVocalsQuality": 0.9994798717656725,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "44",
+          "inputSnrDb": -3.965,
+          "quality": 0.9997858950175921,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 20.31,
+          "loudVocalsQuality": 0.9990791355328195,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "45",
+          "inputSnrDb": -8.857,
+          "quality": 0.9991617633694916,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 11.427,
+          "loudVocalsQuality": 0.9982351680418047,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "46",
+          "inputSnrDb": -8.906,
+          "quality": 0.9991716395769923,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 16.863,
+          "loudVocalsQuality": 0.9967701261922712,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "47",
+          "inputSnrDb": 0.429,
+          "quality": 0.999156065829078,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 20.534,
+          "loudVocalsQuality": 0.9987680395394959,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "48",
+          "inputSnrDb": -7.505,
+          "quality": 0.9987758613557356,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 12.465,
+          "loudVocalsQuality": 0.9956898738535536,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        },
+        {
+          "tag": "49",
+          "inputSnrDb": -2.251,
+          "quality": 0.9990667451342761,
+          "usable": true,
+          "lag": 321,
+          "vocalSdr": 18.744,
+          "loudVocalsQuality": 0.9987657254213282,
+          "loudUsable": true,
+          "wrongQuality": 0,
+          "wrongUsable": false
+        }
+      ]
+    }
+  },
+  "shapesSec": 3.6,
+  "boundarySec": 6.5,
+  "diffSec": 4.9,
+  "diffscanSec": 9.5,
+  "nonLocalRequests": []
+}

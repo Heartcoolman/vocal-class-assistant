@@ -1,0 +1,176 @@
+{
+  "electron": "45.8.1",
+  "chrome": "156.0.8078.157",
+  "arch": "arm64",
+  "test": "speed180",
+  "results": {
+    "speed180": {
+      "seconds": 180,
+      "sampleRate": 44100,
+      "ms": 12228,
+      "rtf": 0.0679,
+      "footprintBeforeMB": 85,
+      "footprintPeakBeforeMB": 290,
+      "footprintAfterMB": 305,
+      "footprintPeakMB": 580,
+      "rendererRssBeforeMB": 160,
+      "rendererRssPeakMB": 978,
+      "rendererRssPeakDeltaMB": 818,
+      "inputAndOutputArraysMB": 182,
+      "jsHeapBeforeMB": 65,
+      "jsHeapPeakMB": 65,
+      "rafFrames": 1589,
+      "rafMaxGapMs": 9.7,
+      "rafFramesOver50ms": 0,
+      "maxProgressGapMs": 363,
+      "progressMonotonic": true,
+      "stages": [
+        "正在载入模型",
+        "正在分离人声",
+        "正在合成音轨"
+      ],
+      "lengthOk": true,
+      "maxSumErr": 2.9802322387695312e-8,
+      "memSeriesMsMB": [
+        [
+          0,
+          160
+        ],
+        [
+          362,
+          713
+        ],
+        [
+          728,
+          758
+        ],
+        [
+          1091,
+          770
+        ],
+        [
+          1456,
+          791
+        ],
+        [
+          1818,
+          796
+        ],
+        [
+          2182,
+          785
+        ],
+        [
+          2545,
+          789
+        ],
+        [
+          2908,
+          806
+        ],
+        [
+          3273,
+          828
+        ],
+        [
+          3638,
+          832
+        ],
+        [
+          4001,
+          849
+        ],
+        [
+          4366,
+          853
+        ],
+        [
+          4731,
+          870
+        ],
+        [
+          5095,
+          831
+        ],
+        [
+          5458,
+          835
+        ],
+        [
+          5822,
+          852
+        ],
+        [
+          6187,
+          856
+        ],
+        [
+          6549,
+          877
+        ],
+        [
+          6911,
+          894
+        ],
+        [
+          7274,
+          898
+        ],
+        [
+          7638,
+          915
+        ],
+        [
+          8001,
+          923
+        ],
+        [
+          8365,
+          900
+        ],
+        [
+          8728,
+          885
+        ],
+        [
+          9091,
+          889
+        ],
+        [
+          9456,
+          906
+        ],
+        [
+          9820,
+          914
+        ],
+        [
+          10184,
+          931
+        ],
+        [
+          10548,
+          949
+        ],
+        [
+          10913,
+          953
+        ],
+        [
+          11277,
+          970
+        ],
+        [
+          11641,
+          930
+        ],
+        [
+          12006,
+          934
+        ]
+      ]
+    }
+  },
+  "speed180Sec": 15,
+  "nonLocalRequests": []
+}

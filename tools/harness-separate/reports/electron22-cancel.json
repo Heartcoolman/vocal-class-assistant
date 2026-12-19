@@ -1,0 +1,72 @@
+{
+  "electron": "22.3.27",
+  "chrome": "108.0.5359.215",
+  "arch": "arm64",
+  "test": "cancel",
+  "results": {
+    "cancel": {
+      "abortedAtFraction": 0.505,
+      "abortedAfterMs": 6568,
+      "errorName": "AbortError",
+      "promiseRejectedAfterAbortMs": 0.1,
+      "rendererCpuBeforeAbortPct": 10,
+      "rendererCpuSamplesAfterAbort": [
+        [
+          8.10009765625,
+          10
+        ],
+        [
+          69.10009765625,
+          6
+        ],
+        [
+          129.10009765625,
+          0
+        ],
+        [
+          189.10009765625,
+          0
+        ],
+        [
+          250.10009765625,
+          0
+        ],
+        [
+          310.10009765625,
+          0
+        ],
+        [
+          360.10009765625,
+          0
+        ],
+        [
+          411.10009765625,
+          0
+        ],
+        [
+          470.10009765625,
+          0
+        ],
+        [
+          529.10009765625,
+          0
+        ],
+        [
+          587.10009765625,
+          0
+        ],
+        [
+          646.10009765625,
+          0
+        ]
+      ],
+      "cpuBelow30PctAfterMs": 8.10009765625,
+      "rssBeforeMB": 168,
+      "rssPeakMB": 768,
+      "rssTwoSecondsAfterAbortMB": 443,
+      "alreadyAbortedSignal": "AbortError"
+    }
+  },
+  "cancelSec": 9.9,
+  "nonLocalRequests": []
+}

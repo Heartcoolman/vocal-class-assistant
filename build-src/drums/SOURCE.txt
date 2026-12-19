@@ -1,0 +1,52 @@
+Virtuosity Drums one-shot samples used by tools/render_songs.py
+
+Library:    Virtuosity Drums, by Versilian Studios and Karoryfer Samples
+            Real acoustic jazz kit ("house kit" of Virtuosity Musical Instruments, Boston, MA),
+            played with sticks by Austin McMahon, recorded with multiple microphones.
+Repository: https://github.com/sfzinstruments/virtuosity_drums
+Commit:     9f04cf9a734527edfbb0a4eee1f674e45bbf71bc (master, committed 2026-04-21)
+Download:   https://raw.githubusercontent.com/sfzinstruments/virtuosity_drums/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/<path>
+            Each download was checked against the git blob hash in the repository tree at that commit.
+License:    Creative Commons CC0 1.0 Universal (public domain dedication)
+            https://creativecommons.org/publicdomain/zero/1.0/
+            Repository copy: https://github.com/sfzinstruments/virtuosity_drums/blob/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc/LICENSE
+            Also stated on https://versilian-studios.com/virtuosity-drums/ ("open source (Creative Commons 0)").
+
+Original files (24-bit FLAC, 48 kHz; close mics mono, overheads stereo), sha256:
+a317688b4a81cb833c579f0004beb4fef46b3c80c858448fe3413b2f9b9410be  Samples/kickmic/kick/kickmic_kick_snon_vl3_rr1.flac
+387835266e8c7b12310ff41956503d0d9af93722bdcb77f683a1a0d4bdaa67eb  Samples/kickmic/kick/kickmic_kick_snon_vl3_rr2.flac
+eb415311ae9dd3068e1ee7b06600556fb1f0c6b7a2e795f2ecb57aadb22ef970  Samples/oh/kick/oh_kick_snon_vl3_rr1.flac
+001cfa07499a785cfdc4b05d7890922e1f2aa6f910601725c0caff41f4b00698  Samples/oh/kick/oh_kick_snon_vl3_rr2.flac
+0502bc52223f14b111be0f741325faa892f745bd8fc173ec9e960b5c7533c289  Samples/snaremic/snare/snaremic_snare_center_vl26.flac
+dc9fa9828aab79372f7b6c3405fc7acd2bef5024cf9189284fbeb329b037d862  Samples/snaremic/snare/snaremic_snare_center_vl27.flac
+0e43265973be2fe792aa3546da5ea2067f52e620b459de71373d165e3c5c3eca  Samples/oh/snare/oh_snare_center_vl26.flac
+7c5204e8c29598554aaad842e260b7eee71b3f42f039b02c9ab0fdeccd68eea7  Samples/oh/snare/oh_snare_center_vl27.flac
+328a4d33daf15c72362db234312eba56eda60c1668f5c39a5527d61279793fef  Samples/oh/hh/oh_hh_closed_vl3_rr1.flac
+53727d06a33fc153df450657aeeba08dd66fa9059825f92227b1c963fd2136b3  Samples/oh/hh/oh_hh_closed_vl3_rr2.flac
+2183465bbbeacabe792712f4ed5efc78b33517cf5dbc53e34b8e5b6215bc3139  Samples/oh/hh/oh_hh_closed_vl3_rr3.flac
+62e71f489b2b1c81169e16f430f2458aed0b698d6467318deedfd8198c07c34e  Samples/oh/hh/oh_hh_closed_vl3_rr4.flac
+
+Conversion (same file name, .wav): 44.1 kHz, 16-bit PCM, stereo (mono close mics duplicated to both channels)
+  ffmpeg -i <file>.flac -map_metadata -1 -fflags +bitexact -flags:a +bitexact -ac 2 \
+         -af aresample=44100:filter_size=64:dither_method=triangular -c:a pcm_s16le <file>.wav
+Converted files, sha256:
+a62dc557158c1b38b1d5f847d89cfee4a22f6d11c1096dbea450abcab768d7a0  kickmic_kick_snon_vl3_rr1.wav
+cc3373ede1abf9e48253a0c6f16349a94a508c47fae2a042c7400d024c38a298  kickmic_kick_snon_vl3_rr2.wav
+6fff686d891786daeedfa595fdaa2f768a5de475a57c88e0039bbd8668c9d334  oh_kick_snon_vl3_rr1.wav
+3412f897447337b3606cf94c8694eed55e23b9a755af4bc8413632bc413af6c1  oh_kick_snon_vl3_rr2.wav
+30078152bbb78dc04909017e770bee364ba11e57399ba1022bb806959f5d52c7  snaremic_snare_center_vl26.wav
+ede6fd1836edf13f039c39d8b2bf5b9d1a69a390b1f6de8df7b6ea6b5927b3ab  snaremic_snare_center_vl27.wav
+44189af710d0f1746696e88d2ad13542b996a19d0dc0fcfeafe8d315cf8bdf10  oh_snare_center_vl26.wav
+3bb0d3b066b808f9537bcffff6ceb0ed5bb01f9158918c62cb33ef5e89f4254b  oh_snare_center_vl27.wav
+df4ee833ebb5eb571dc482ae24d1cb2bf23e4fcc52a86d9ad25377fd913a5fee  oh_hh_closed_vl3_rr1.wav
+1264331ae2214b05dfcf186e9c35c8afd3c57d6cd8bba89fd3660a4e9c600537  oh_hh_closed_vl3_rr2.wav
+50dd6f733ddc9a0927a8a1a5b262db99edf3eeee07ea71eb4f3a964b47466b5c  oh_hh_closed_vl3_rr3.wav
+ff5710a814c714cf878c255775d0ad5ab1f918fe392a992084e149f46674f6ca  oh_hh_closed_vl3_rr4.wav
+
+Use in tools/render_songs.py:
+  kick  = kick mic + overheads of the same take (kick, snares on, velocity layer 3, round robins 1-2)
+  snare = snare mic + overheads of the same take (center hit, velocity layers 26 and 27)
+  hi-hat = overheads only (closed hit, velocity layer 3, round robins 1-4)
+  Each hit is trimmed to start at the first sample above -40 dB of its peak, cut to
+  0.6 s (kick), 0.45 s (snare) or 0.2 s (hi-hat) with a 50 ms linear fade-out, and scaled
+  so the drum loudness in the mix matches the previous accompaniment.

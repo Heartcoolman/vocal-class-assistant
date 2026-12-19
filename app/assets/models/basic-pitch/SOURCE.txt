@@ -1,0 +1,19 @@
+Basic Pitch note/onset/contour model (ICASSP 2022, "nmp")
+
+Repository: https://github.com/spotify/basic-pitch
+Commit:     fa5997af0a8210982619003269994a1be25eddf3
+Path:       basic_pitch/saved_models/icassp_2022/nmp.onnx
+URL:        https://raw.githubusercontent.com/spotify/basic-pitch/fa5997af0a8210982619003269994a1be25eddf3/basic_pitch/saved_models/icassp_2022/nmp.onnx
+Size:       230444 bytes
+SHA-256:    2c3c1d144bfa61ad236e92e169c13535c880469a12a047d4e73451f2c059a0ec
+Git blob:   c30e5f9438e798604b7177aa26be1fe64482f767 (matches the tree entry at the commit above)
+Licence:    Apache License 2.0 (see LICENSE, identical to the repository's LICENSE at that commit)
+
+NOTICE (from the repository's NOTICE file):
+Basic Pitch
+Copyright 2022 Spotify AB
+This product includes software developed at Spotify AB (http://www.spotify.com/).
+
+The windowing and output unwrapping in app/renderer/js/poly-core.js (posteriorgrams) are a
+JavaScript port of basic_pitch/inference.py (Apache-2.0), with changes. Note events are made by the
+app's own part tracking from the model's note and onset outputs; basic_pitch/note_creation.py is not used.

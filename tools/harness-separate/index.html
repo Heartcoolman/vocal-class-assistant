@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:">
+  <title>separate harness</title>
+  <style>body { font: 13px sans-serif; background: #0f1730; color: #ddd; } #bar { height: 8px; background: #4a7; width: 0; }</style>
+</head>
+<body>
+  <div id="status">starting</div>
+  <div id="bar"></div>
+  <script src="test.js"></script>
+</body>
+</html>

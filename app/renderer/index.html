@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:">
+  <title>少儿声乐教学助手</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark" id="brand-mark"></span><span class="brand-name">少儿声乐教学助手</span></div>
+    <nav class="tabs" id="tabs">
+      <button class="tab" data-page="practice"><span class="tab-num">1</span>练声</button>
+      <button class="tab" data-page="library"><span class="tab-num">2</span>我的曲库</button>
+      <button class="tab" data-page="teach"><span class="tab-num">3</span>歌曲教学</button>
+      <button class="tab" data-page="lesson"><span class="tab-num">4</span>智能备课</button>
+    </nav>
+    <div class="now-playing" id="now-playing" hidden></div>
+  </header>
+
+  <main>
+    <!-- 练声 -->
+    <section class="page" id="page-practice">
+      <aside class="pr-patterns" id="pr-patterns"></aside>
+      <div class="pr-stage">
+        <div class="pr-head">
+          <div class="pr-key" id="pr-key">1 = C</div>
+          <div class="pr-meta">
+            <div class="pr-name" id="pr-name"></div>
+            <div class="pr-tip" id="pr-tip"></div>
+          </div>
+          <div class="pr-round" id="pr-round"></div>
+        </div>
+        <div class="pr-bars" id="pr-bars"></div>
+        <div class="pr-status" id="pr-status"></div>
+        <div class="pr-transport">
+          <button class="btn btn-primary btn-xl" id="pr-start"></button>
+          <button class="btn btn-xl" id="pr-stop"></button>
+          <button class="btn btn-xl btn-toggle" id="pr-loop"></button>
+        </div>
+      </div>
+      <aside class="pr-settings" id="pr-settings"></aside>
+    </section>
+
+    <!-- 曲库 -->
+    <section class="page" id="page-library">
+      <div class="lib-toolbar">
+        <label class="search">
+          <span class="search-icon" id="search-icon"></span>
+          <input type="search" id="lib-search" placeholder="搜索歌名或歌手" autocomplete="off" spellcheck="false">
+        </label>
+        <div class="chips" id="lib-chips"></div>
+        <button class="btn btn-primary" id="lib-import"></button>
+      </div>
+      <div class="lib-grid" id="lib-grid"></div>
+      <div class="drop-overlay" id="drop-overlay" hidden><div>松开鼠标，导入音频文件<small>支持 MP3 · WAV · M4A，同名 LRC 歌词会自动关联</small></div></div>
+    </section>
+
+    <!-- 歌曲教学 -->
+    <section class="page" id="page-teach">
+      <div class="teach-head">
+        <div class="teach-info">
+          <div class="teach-title" id="teach-title">还没有选择歌曲</div>
+          <div class="teach-meta"><span class="teach-sub" id="teach-sub"></span><span class="teach-badges" id="teach-badges"></span></div>
+        </div>
+        <div class="teach-actions">
+          <div class="seg" id="seg-view" hidden><button data-view="lyrics">歌词</button><button data-view="jianpu">简谱</button></div>
+          <button class="btn btn-toggle" id="btn-phrase" title="一句一句地教（↑ ↓ 换句）"></button>
+          <button class="btn" id="btn-tools" title="曲谱、AI 制谱、人声分离"></button>
+        </div>
+      </div>
+      <div class="stage" id="stage">
+        <div class="lyric lyric-prev" id="ly-prev"></div>
+        <div class="lyric lyric-cur" id="ly-cur"></div>
+        <div class="line-progress"><i id="ly-bar"></i></div>
+        <div class="lyric lyric-next" id="ly-next"></div>
+        <div class="jp-view" id="jp-view" hidden>
+          <div class="jp-head"><span class="jp-key" id="jp-key"></span><span class="jp-meta" id="jp-meta"></span><div class="seg seg-part" id="seg-part" hidden></div><span class="jp-status" id="jp-status"></span></div>
+          <div class="jp-cur" id="jp-cur"></div>
+          <div class="jp-next" id="jp-next"></div>
+        </div>
+        <div class="follow-cue" id="follow-cue" hidden><div class="fc-title" id="fc-title">轮到小朋友唱啦</div><div class="fc-sub" id="fc-sub"></div><div class="fc-track"><i id="fc-bar"></i></div></div>
+        <div class="stage-msg" id="stage-msg" hidden></div>
+      </div>
+      <div class="phrase-bar" id="phrase-bar" hidden>
+        <button class="btn" id="ph-prev" title="上一句（↑）"></button>
+        <div class="ph-label" id="ph-label"></div>
+        <button class="btn" id="ph-next" title="下一句（↓）"></button>
+        <button class="btn" id="ph-replay"></button>
+        <div class="seg" id="ph-reps"></div>
+        <button class="btn btn-toggle" id="ph-follow" title="每唱完一句，停下同样长的时间让孩子跟唱"></button>
+        <button class="btn btn-toggle" id="ph-auto" title="遍数唱完后自动进入下一句"></button>
+        <button class="btn btn-toggle" id="ph-rotate" title="多声部曲谱：第 1 遍第一组唱高声部，第 2 遍第二组唱低声部，最后一遍全体合唱" hidden></button>
+      </div>
+      <div class="dock" id="dock">
+        <div class="dock-row">
+          <span class="time" id="t-cur">00:00</span>
+          <div class="seek" id="seek"><div class="seek-track"><div class="seek-fill" id="seek-fill"></div><div class="seek-ticks" id="seek-ticks"></div></div><div class="seek-thumb" id="seek-thumb"></div><div class="seek-tip" id="seek-tip" hidden></div></div>
+          <span class="time" id="t-dur">00:00</span>
+        </div>
+        <div class="dock-row dock-controls">
+          <button class="btn btn-round" id="btn-restart" title="从头开始"></button>
+          <button class="btn btn-round btn-play" id="btn-play" title="播放 / 暂停（空格）"></button>
+          <div class="group" id="grp-track"><span class="group-label">音轨</span><div class="seg" id="seg-track"></div></div>
+          <div class="group"><span class="group-label">速度</span><div class="seg" id="seg-rate"></div></div>
+          <div class="group"><span class="group-label">升降调</span>
+            <div class="stepper">
+              <button class="btn btn-step" id="pitch-down" title="降一个半音"></button>
+              <div class="step-val" id="pitch-val">原调</div>
+              <button class="btn btn-step" id="pitch-up" title="升一个半音"></button>
+            </div>
+          </div>
+          <button class="btn" id="btn-reset" title="速度和调高还原"></button>
+          <button class="btn btn-round" id="btn-full" title="全屏（Esc 退出）"></button>
+        </div>
+      </div>
+    </section>
+    <!-- 智能备课 -->
+    <section class="page" id="page-lesson">
+      <div class="ls-toolbar">
+        <select id="ls-song" title="选择要备课的歌曲"></select>
+        <div class="seg" id="ls-age"></div>
+        <div class="seg" id="ls-min"></div>
+        <span class="spacer"></span>
+        <button class="btn" id="ls-pdf"></button>
+      </div>
+      <div class="ls-body" id="ls-body"></div>
+    </section>
+  </main>
+
+  <div class="modal" id="modal" hidden></div>
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="vendor/SignalsmithStretch.js"></script>
+  <script src="js/util.js"></script>
+  <script src="js/lrc.js"></script>
+  <script src="js/player.js"></script>
+  <script src="js/piano.js"></script>
+  <script src="js/score.js"></script>
+  <script src="js/jianpu.js"></script>
+  <script src="js/accomp.js"></script>
+  <script src="js/phrase.js"></script>
+  <script src="js/editor.js"></script>
+  <script src="js/separate.js"></script>
+  <script src="js/transcribe.js"></script>
+  <script src="js/poly.js"></script>
+  <script src="js/lyric-align.js"></script>
+  <script src="js/lyric-match.js"></script>
+  <script src="js/asr.js"></script>
+  <script src="js/tools.js"></script>
+  <script src="js/lesson.js"></script>
+  <script src="js/practice.js"></script>
+  <script src="js/library.js"></script>
+  <script src="js/teach.js"></script>
+  <script src="js/app.js"></script>
+  <div id="print-doc" class="print-doc"></div>
+</body>
+</html>
